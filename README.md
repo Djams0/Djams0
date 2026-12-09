@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/djamil-paris-comic.webp" alt="Bannière BD originale : Djamil, lunettes et tenue urbaine, entre création numérique et officine dans les rues de Paris" width="100%">
+  <img src="./assets/djamil-paris-comic.webp" alt="Bannière BD : Djamil devant son ordinateur, la tour Eiffel et une pharmacie dans un Paris aux couleurs vives" width="100%">
 </p>
 
 <h1 align="center">Djamil / Djams0 ⚡</h1>
