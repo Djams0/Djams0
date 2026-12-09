@@ -1,30 +1,22 @@
 <p align="center">
-  <img src="./assets/djamil-manga-banner.png" alt="Illustration originale façon manga : Djamil entre développement, données et officine" width="100%">
+  <img src="./assets/djamil-paris-comic.webp" alt="Bannière BD originale : Djamil, lunettes et tenue urbaine, entre création numérique et officine dans les rues de Paris" width="100%">
 </p>
 
 <h1 align="center">Djamil / Djams0 ⚡</h1>
-
 <p align="center">
   <strong>Développement · Data & IA · UX/UI · Pharmacie</strong><br>
-  Je construis des outils utiles, avec un œil pour l'expérience utilisateur et les besoins du terrain.
+  Je construis des outils utiles, entre le code et les besoins du terrain.
 </p>
 
 <p align="center">
-  <a href="https://github.com/Djams0/Maquette_LokasyonPeyi"><img alt="Voir Lokasyon Péyi" src="https://img.shields.io/badge/🚗_Lokasyon_Péyi-145D4C?style=for-the-badge"></a>
-  <a href="https://github.com/Djams0/python_samah_bashbord_B3"><img alt="Voir Dashaalia" src="https://img.shields.io/badge/📊_Dashaalia-152C27?style=for-the-badge"></a>
-  <a href="https://github.com/Djams0/revision_informatique"><img alt="Voir la formation informatique" src="https://img.shields.io/badge/📚_Formation_info-B88B37?style=for-the-badge"></a>
+  <a href="https://github.com/Djams0/Maquette_LokasyonPeyi"><img alt="Lokasyon Péyi" src="https://img.shields.io/badge/Lokasyon_Péyi-145D4C?style=for-the-badge"></a>
+  <a href="https://github.com/Djams0/python_samah_bashbord_B3"><img alt="Dashaalia" src="https://img.shields.io/badge/Dashaalia-5B3DA1?style=for-the-badge"></a>
+  <a href="https://github.com/Djams0/revision_informatique"><img alt="Formation informatique" src="https://img.shields.io/badge/Formation_info-C95B5B?style=for-the-badge"></a>
 </p>
 
-## 📖 Mon arc actuel
+### 🧰 Ma boîte à outils
 
-**BTS SIO SLAM → Data & IA → M1 SI/BI au Cnam**  
-**+ DEUST préparateur en pharmacie en alternance → logiciels de santé**
-
-J'aime relier le code, la donnée et ce que je vois chaque jour en officine. Mon réflexe : comprendre, construire, tester, améliorer.
-
-## 🧰 Ma boîte à outils
-
-<p>
+<p align="center">
   <img alt="Python" src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=white">
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E">
   <img alt="Node.js" src="https://img.shields.io/badge/Node.js-296A42?style=for-the-badge&logo=nodedotjs&logoColor=white">
@@ -35,27 +27,40 @@ J'aime relier le code, la donnée et ce que je vois chaque jour en officine. Mon
   <img alt="Figma" src="https://img.shields.io/badge/Figma-7A4E9B?style=for-the-badge&logo=figma&logoColor=white">
 </p>
 
-## 🗺️ Mes projets
+<details>
+<summary><strong>🎞️ Mon parcours et la suite</strong></summary>
 
-| | |
-| --- | --- |
-| [🚗 **Lokasyon Péyi**](https://github.com/Djams0/Maquette_LokasyonPeyi) | Maquette de location entre particuliers, parcours client et propriétaire, UX/UI. |
-| [📊 **Dashaalia**](https://github.com/Djams0/python_samah_bashbord_B3) | Dashboard d'équipe pour des données d'interprétariat médical. |
-| [📚 **Formation informatique**](https://github.com/Djams0/revision_informatique) | Parcours guidé de 18 semaines pour débuter de zéro. |
+BTS SIO SLAM → Data & IA → **M1 SI/BI au Cnam**. En parallèle, **DEUST préparateur en pharmacie en alternance**.
 
-## 📈 Le journal d'aventure GitHub
+Mon prochain arc : contribuer à des logiciels de santé et de pharmacie qui simplifient vraiment le quotidien.
 
-<p align="center">
-  <img alt="Historique des contributions GitHub de Djams0" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Djams0&theme=ayu_mirage" width="100%">
-</p>
-<p align="center">
-  <img alt="Statistiques GitHub de Djams0" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Djams0&theme=ayu_mirage" height="180">
-  <img alt="Langages utilisés dans les dépôts GitHub de Djams0" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Djams0&theme=ayu_mirage" height="180">
-</p>
+</details>
 
 <details>
-<summary>🎬 Scène après le générique</summary>
+<summary><strong>🗺️ Mes projets — ouvrir le carnet</strong></summary>
 
-Musculation 🏋️ · animés 🍿 · retouche photo 📷 · piano en apprentissage 🎹
+- [🚗 Lokasyon Péyi](https://github.com/Djams0/Maquette_LokasyonPeyi) · Maquette de location entre particuliers, UX/UI et parcours client/propriétaire.
+- [📊 Dashaalia](https://github.com/Djams0/python_samah_bashbord_B3) · Dashboard de données d'interprétariat médical, projet d'équipe.
+- [📚 Formation informatique](https://github.com/Djams0/revision_informatique) · 18 semaines pour apprendre depuis les bases.
+
+</details>
+
+<details>
+<summary><strong>📈 Mon activité GitHub — voir les cartes</strong></summary>
+
+<p align="center">
+  <img alt="Contributions GitHub de Djams0" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Djams0&theme=ayu_mirage" width="100%">
+</p>
+<p align="center">
+  <img alt="Statistiques GitHub de Djams0" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Djams0&theme=ayu_mirage" height="170">
+  <img alt="Langages des dépôts de Djams0" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Djams0&theme=ayu_mirage" height="170">
+</p>
+
+</details>
+
+<details>
+<summary><strong>🍿 Après le générique</strong></summary>
+
+Animés et mangas · musculation · retouche photo · piano en apprentissage 🎹
 
 </details>
