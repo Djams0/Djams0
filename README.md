@@ -1,40 +1,61 @@
-# Salut, moi c'est Djamil 👋
+<p align="center">
+  <img src="./assets/djamil-manga-banner.png" alt="Illustration originale façon manga : Djamil entre développement, données et officine" width="100%">
+</p>
 
-**Mansour Djamil Ndiaye** · Développement logiciel, data & IA · Région parisienne
+<h1 align="center">Djamil / Djams0 ⚡</h1>
 
-> Un pied dans le code, l'autre en officine. J'aime construire des outils qui répondent à de vrais besoins et des interfaces que l'on a envie d'utiliser.
+<p align="center">
+  <strong>Développement · Data & IA · UX/UI · Pharmacie</strong><br>
+  Je construis des outils utiles, avec un œil pour l'expérience utilisateur et les besoins du terrain.
+</p>
 
-Je suis issu d'un **BTS SIO option SLAM** et d'un parcours en **data science et intelligence artificielle**. Je poursuis aujourd'hui des études en **systèmes d'information et business intelligence au Cnam**, en parallèle d'un **DEUST de préparateur en pharmacie en alternance**. Cette double expérience nourrit mon intérêt pour les logiciels de santé et les produits numériques utiles au quotidien.
+<p align="center">
+  <a href="https://github.com/Djams0/Maquette_LokasyonPeyi"><img alt="Voir Lokasyon Péyi" src="https://img.shields.io/badge/🚗_Lokasyon_Péyi-145D4C?style=for-the-badge"></a>
+  <a href="https://github.com/Djams0/python_samah_bashbord_B3"><img alt="Voir Dashaalia" src="https://img.shields.io/badge/📊_Dashaalia-152C27?style=for-the-badge"></a>
+  <a href="https://github.com/Djams0/revision_informatique"><img alt="Voir la formation informatique" src="https://img.shields.io/badge/📚_Formation_info-B88B37?style=for-the-badge"></a>
+</p>
 
-### Ce qui me motive
+## 📖 Mon arc actuel
 
-- **Comprendre le problème avant de coder** : écouter les utilisateurs, clarifier le parcours, puis choisir une solution adaptée.
-- **Relier les disciplines** : développement web, données, UX/UI et connaissance du terrain en pharmacie.
-- **Progresser concrètement** : tester, accepter les retours, corriger et documenter ce que j'apprends.
+**BTS SIO SLAM → Data & IA → M1 SI/BI au Cnam**  
+**+ DEUST préparateur en pharmacie en alternance → logiciels de santé**
 
-### Quelques projets à explorer
+J'aime relier le code, la donnée et ce que je vois chaque jour en officine. Mon réflexe : comprendre, construire, tester, améliorer.
 
-| Projet | Ce que tu y trouveras |
+## 🧰 Ma boîte à outils
+
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E">
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-296A42?style=for-the-badge&logo=nodedotjs&logoColor=white">
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-005C84?style=for-the-badge">
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
+  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
+  <img alt="Figma" src="https://img.shields.io/badge/Figma-7A4E9B?style=for-the-badge&logo=figma&logoColor=white">
+</p>
+
+## 🗺️ Mes projets
+
+| | |
 | --- | --- |
-| [Lokasyon Péyi — maquette](https://github.com/Djams0/Maquette_LokasyonPeyi) | Une maquette fonctionnelle de location de voitures entre particuliers : parcours client et propriétaire, administration, API simulée et travail UX/UI. |
-| [Dashaalia — dashboard analytique](https://github.com/Djams0/python_samah_bashbord_B3) | Un projet d'équipe autour de données d'interprétariat médical, avec filtres, indicateurs et visualisations en Python, Streamlit et Plotly. |
-| [Formation informatique débutante](https://github.com/Djams0/revision_informatique) | Un parcours progressif sur 18 semaines, des premiers pas sur ordinateur au pseudo-code, à Python et à un projet personnel. |
+| [🚗 **Lokasyon Péyi**](https://github.com/Djams0/Maquette_LokasyonPeyi) | Maquette de location entre particuliers, parcours client et propriétaire, UX/UI. |
+| [📊 **Dashaalia**](https://github.com/Djams0/python_samah_bashbord_B3) | Dashboard d'équipe pour des données d'interprétariat médical. |
+| [📚 **Formation informatique**](https://github.com/Djams0/revision_informatique) | Parcours guidé de 18 semaines pour débuter de zéro. |
 
-### Mes outils de travail
+## 📈 Le journal d'aventure GitHub
 
-`Python` · `JavaScript` · `HTML/CSS` · `SQL` · `Node.js` · `Streamlit` · `Docker` · `Git/GitHub`
-
-Je m'intéresse aussi à la **conception UX/UI**, à la qualité des parcours et à la façon dont les données peuvent aider à prendre de meilleures décisions.
-
-### La suite ?
-
-J'aimerais contribuer à des **logiciels pour la santé et la pharmacie**, là où mon expérience du développement et celle de l'officine peuvent se compléter. J'aime également les projets qui rendent un service compliqué plus simple à utiliser.
+<p align="center">
+  <img alt="Historique des contributions GitHub de Djams0" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Djams0&theme=ayu_mirage" width="100%">
+</p>
+<p align="center">
+  <img alt="Statistiques GitHub de Djams0" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Djams0&theme=ayu_mirage" height="180">
+  <img alt="Langages utilisés dans les dépôts GitHub de Djams0" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Djams0&theme=ayu_mirage" height="180">
+</p>
 
 <details>
-<summary>Et quand je ferme l'éditeur ?</summary>
+<summary>🎬 Scène après le générique</summary>
 
-Salle de sport, animés, retouche photo… et premières notes au piano 🎹. Je suis curieux, exigeant avec mon travail, et je préfère apprendre d'une erreur plutôt que la cacher.
+Musculation 🏋️ · animés 🍿 · retouche photo 📷 · piano en apprentissage 🎹
 
 </details>
-
-**Une idée, un retour ou un projet à partager ?** [Retrouve-moi sur GitHub](https://github.com/Djams0).
