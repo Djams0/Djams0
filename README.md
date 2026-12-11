@@ -1,65 +1,61 @@
 <p align="center">
-  <img src="./assets/djamil-paris-comic.webp" alt="Bannière BD : Djamil devant son ordinateur, la tour Eiffel et une pharmacie dans un Paris aux couleurs vives" width="100%">
+  <img src="assets/djamil-paris-comic.webp" alt="Djamil à Paris, entre informatique et pharmacie" width="100%" />
 </p>
 
-<h1 align="center">Djamil / Djams0 ⚡</h1>
-<p align="center">
-  <strong>Développement · Data & IA · UX/UI · Pharmacie</strong><br>
-  Je construis des outils utiles, entre le code et les besoins du terrain.
-</p>
+<h1 align="center">Salut, moi c'est Djamil 👋</h1>
 
 <p align="center">
-  <a href="https://github.com/Djams0/Maquette_LokasyonPeyi"><img alt="Lokasyon Péyi" src="https://img.shields.io/badge/Lokasyon_Péyi-145D4C?style=for-the-badge"></a>
-  <a href="https://github.com/Djams0/python_samah_bashbord_B3"><img alt="Dashaalia" src="https://img.shields.io/badge/Dashaalia-5B3DA1?style=for-the-badge"></a>
-  <a href="https://github.com/Djams0/revision_informatique"><img alt="Formation informatique" src="https://img.shields.io/badge/Formation_info-C95B5B?style=for-the-badge"></a>
+  <strong>Développement · Data & IA · UX/UI · Pharmacie</strong><br />
+  Je construis des outils utiles en reliant le code aux besoins du terrain.
 </p>
-
-### 🧰 Ma boîte à outils
 
 <p align="center">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=white">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E">
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-296A42?style=for-the-badge&logo=nodedotjs&logoColor=white">
-  <img alt="SQL" src="https://img.shields.io/badge/SQL-005C84?style=for-the-badge">
-  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white">
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
-  <img alt="Figma" src="https://img.shields.io/badge/Figma-7A4E9B?style=for-the-badge&logo=figma&logoColor=white">
+  <a href="#projets-en-vedette">Voir mes projets</a> ·
+  <a href="#mon-parcours">Mon parcours</a> ·
+  <a href="https://github.com/Djams0?tab=repositories">Tous mes dépôts</a>
 </p>
+
+<p align="center">
+  <img src="assets/parcours-code-care.svg" alt="Mon parcours : développement et data d'un côté, expérience en pharmacie de l'autre, réunis autour de logiciels de santé utiles" width="100%" />
+</p>
+
+## Projets en vedette
+
+Trois projets, trois façons de transformer un besoin concret en outil utilisable.
+
+<p align="center">
+  <img src="assets/projets-en-vedette.svg" alt="Illustrations de Lokasyon Péyi, Dashaalia et Formation informatique" width="100%" />
+</p>
+
+| Projet | Problème abordé | Ce que j'y travaille |
+| :--- | :--- | :--- |
+| [**Lokasyon Péyi**](https://github.com/Djams0/Maquette_LokasyonPeyi) | Rendre la location de voitures entre particuliers plus claire en Guadeloupe. | Parcours client et propriétaire, maquette fonctionnelle, UX/UI et contrôle des états. **La maquette utilise des données fictives.** |
+| [**Dashaalia**](https://github.com/Djams0/python_samah_bashbord_B3) | Rendre lisibles des données de sessions d'interprétariat médical. | Projet d'équipe : tableau de bord Python, Streamlit et Plotly, filtres et indicateurs. |
+| [**Formation informatique**](https://github.com/Djams0/revision_informatique) | Aider une personne débutante à apprendre sans se perdre. | Parcours guidé de 18 semaines, cours, exercices et corrigés progressifs. |
+
+## Mon parcours
+
+**BTS SIO SLAM** → **Data & IA** → **M1 Systèmes d'information et Business Intelligence au Cnam**. En parallèle, je prépare un **DEUST de préparateur en pharmacie en alternance**.
+
+À terme, j'aimerais contribuer à des logiciels utilisés en pharmacie et dans la santé : des produits fiables, compréhensibles et vraiment utiles aux personnes qui s'en servent.
+
+### Ce que j'utilise dans mes projets
+
+`Python` · `SQL` · `JavaScript` · `HTML/CSS` · `Streamlit` · `Plotly` · `Docker` · `Figma`
 
 <details>
-<summary><strong>🎞️ Mon parcours et la suite</strong></summary>
+<summary><strong>Voir mon activité GitHub</strong></summary>
 
-BTS SIO SLAM → Data & IA → **M1 SI/BI au Cnam**. En parallèle, **DEUST préparateur en pharmacie en alternance**.
+<p align="center">
+  <img alt="Résumé des contributions GitHub de Djams0" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Djams0&theme=ayu_mirage" width="100%" />
+</p>
 
-Mon prochain arc : contribuer à des logiciels de santé et de pharmacie qui simplifient vraiment le quotidien.
+<sub>Ces cartes montrent l'activité publique et les langages des dépôts ; elles ne mesurent pas mon niveau ni le temps consacré à un projet.</sub>
 
 </details>
 
 <details>
-<summary><strong>🗺️ Mes projets — ouvrir le carnet</strong></summary>
-
-- [🚗 Lokasyon Péyi](https://github.com/Djams0/Maquette_LokasyonPeyi) · Maquette de location entre particuliers, UX/UI et parcours client/propriétaire.
-- [📊 Dashaalia](https://github.com/Djams0/python_samah_bashbord_B3) · Dashboard de données d'interprétariat médical, projet d'équipe.
-- [📚 Formation informatique](https://github.com/Djams0/revision_informatique) · 18 semaines pour apprendre depuis les bases.
-
-</details>
-
-<details>
-<summary><strong>📈 Mon activité GitHub — voir les cartes</strong></summary>
-
-<p align="center">
-  <img alt="Contributions GitHub de Djams0" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Djams0&theme=ayu_mirage" width="100%">
-</p>
-<p align="center">
-  <img alt="Statistiques GitHub de Djams0" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Djams0&theme=ayu_mirage" height="170">
-  <img alt="Langages des dépôts de Djams0" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Djams0&theme=ayu_mirage" height="170">
-</p>
-
-</details>
-
-<details>
-<summary><strong>🍿 Après le générique</strong></summary>
+<summary><strong>Et en dehors du code ?</strong></summary>
 
 Animés et mangas · musculation · retouche photo · piano en apprentissage 🎹
 
