@@ -1,66 +1,72 @@
 <p align="center">
-  <img src="./assets/djamil-paris-comic.webp" alt="Bannière BD : Djamil devant son ordinateur, la tour Eiffel et une pharmacie dans un Paris aux couleurs vives" width="100%">
+  <img src="assets/djamil-paris-comic.webp" alt="Djamil à Paris : une bannière de bande dessinée entre ordinateur, ville et pharmacie" width="100%" />
 </p>
 
-<h1 align="center">Djamil / Djams0 ⚡</h1>
-<p align="center">
-  <strong>Développement · Data & IA · UX/UI · Pharmacie</strong><br>
-  Je construis des outils utiles, entre le code et les besoins du terrain.
-</p>
+<h1 align="center">Djamil NDIAYE <sub> / Djams0</sub></h1>
 
 <p align="center">
-  <a href="https://github.com/Djams0/Maquette_LokasyonPeyi"><img alt="Lokasyon Péyi" src="https://img.shields.io/badge/Lokasyon_Péyi-145D4C?style=for-the-badge"></a>
-  <a href="https://github.com/Djams0/python_samah_bashbord_B3"><img alt="Dashaalia" src="https://img.shields.io/badge/Dashaalia-5B3DA1?style=for-the-badge"></a>
-  <a href="https://github.com/Djams0/revision_informatique"><img alt="Formation informatique" src="https://img.shields.io/badge/Formation_info-C95B5B?style=for-the-badge"></a>
+  <strong>Développement · Data & IA · UX/UI · Pharmacie</strong><br />
+  Je construis des outils utiles en reliant la technique aux besoins du terrain.
 </p>
-
-### 🧰 Ma boîte à outils
 
 <p align="center">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=white">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E">
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-296A42?style=for-the-badge&logo=nodedotjs&logoColor=white">
-  <img alt="SQL" src="https://img.shields.io/badge/SQL-005C84?style=for-the-badge">
-  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white">
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
-  <img alt="Figma" src="https://img.shields.io/badge/Figma-7A4E9B?style=for-the-badge&logo=figma&logoColor=white">
+  <a href="#projets--constellation">Projets</a> ·
+  <a href="#parcours--les-prochains-arcs">Parcours</a> ·
+  <a href="#activité-github">Activité</a> ·
+  <a href="https://github.com/Djams0?tab=repositories">Tous les dépôts</a>
 </p>
+
+## Activité GitHub
+
+<picture>
+  <source media="(max-width: 700px)" srcset="assets/dashboard-djams0-mobile.svg" />
+  <img src="assets/dashboard-djams0.svg" alt="Tableau de bord de l'activité GitHub publique de Djams0 : dépôts, PR créées et fusionnées, commits mensuels en courbe et PR mensuelles en colonnes" width="100%" />
+</picture>
+
+<sub>Tableau de bord actualisé automatiquement chaque jour à partir de GitHub, avec la date du relevé indiquée dans l'image. Les PR sont celles que j'ai créées sur des dépôts publics, y compris d'autres comptes ; les dépôts publics sont ceux de mon compte. Les commits publics recherchés sont ceux que GitHub indexe sur les branches par défaut : des commits sur d'autres branches peuvent manquer et ces chiffres peuvent différer du calendrier de contributions. Le mois en cours est partiel. [Périmètre, sources et chiffres mensuels](data/profile-snapshot.json). L'activité ne mesure pas à elle seule le temps de travail ou la qualité du code.</sub>
+
+[Voir toutes mes contributions sur GitHub](https://github.com/Djams0?tab=overview) · [Voir tous mes dépôts](https://github.com/Djams0?tab=repositories)
+
+## Projets / constellation
+
+Mes projets répondent à des problèmes différents. Leurs liens représentent les compétences que j'y développe et que je veux réunir dans mon prochain métier ; **les produits ne sont pas techniquement connectés entre eux**.
+
+<picture>
+  <source media="(max-width: 700px)" srcset="assets/ecosysteme-djams0-mobile.svg" />
+  <img src="assets/ecosysteme-djams0.svg" alt="Carte de cinq expériences indépendantes : Lokasyon Péyi, ObRail Europe, Dashaalia, Formation informatique et travail en officine, réunies par l'objectif professionnel de logiciels de santé" width="100%" />
+</picture>
+
+| Projet / terrain | Ce qui existe aujourd'hui | Ce que cela apporte à mon parcours |
+| :--- | :--- | :--- |
+| [**Lokasyon Péyi · maquette**](https://github.com/Djams0/Maquette_LokasyonPeyi) | Démonstrateur fonctionnel de location de voitures entre particuliers en Guadeloupe : recherches, parcours locataire et propriétaire, administration et scénarios fictifs. | Concevoir une interface compréhensible, documenter des parcours complets et vérifier leur fonctionnement. **Ce n'est pas une plateforme commerciale en production.** |
+| [**ObRail Europe · MSPR B3**](https://github.com/Oggye/MSPR_1_B3) | Projet collectif de prévision de fréquentation ferroviaire : chaîne de données, modèles ML, API, interface et supervision. Dépôt hébergé chez `Oggye`. | **Chef de groupe** : coordination d'une équipe de cinq et contribution au projet. [208 commits sur `main` attribués à mon compte](https://github.com/Oggye/MSPR_1_B3/commits/main/?author=Djams0) lors du relevé du 11 décembre 2026. Le rôle de chef de groupe décrit mon travail, il n'est pas déduit du nombre de commits. |
+| [**Dashaalia · dashboard**](https://github.com/Djams0/python_samah_bashbord_B3) | Projet d'équipe de visualisation des données de sessions d'interprétariat médical, réalisé avec Python, Streamlit et Plotly. | Transformer des données en indicateurs, filtres et graphiques utiles à la lecture. Les « insights IA » du dépôt sont des règles simulées, pas un LLM en production. |
+| [**Formation informatique**](https://github.com/Djams0/revision_informatique) | Parcours débutant de 18 semaines avec cours, exercices, projets guidés et corrigés. | Expliquer des notions techniques simplement et construire une progression pédagogique. |
+| **Expérience en officine** | Observation d'incidents de connexion des postes et préparation d'une fiche de bonnes pratiques dans le cadre de mon projet tutoré. | Comprendre les contraintes quotidiennes d'une pharmacie et traduire un problème de terrain en procédure claire. Aucun accès aux données des patients n'est publié ici. |
+
+**Le fil conducteur :** concevoir, analyser, expliquer, puis confronter les outils aux usages réels. Mon objectif est de contribuer à des logiciels utilisés dans la pharmacie et la santé.
+
+## Parcours / les prochains arcs
+
+<picture>
+  <source media="(max-width: 700px)" srcset="assets/parcours-djams0-mobile.svg" />
+  <img src="assets/parcours-djams0.svg" alt="Frise : BTS SIO SLAM obtenu en 2025, B3 Data et IA achevée en 2026, M1 SI/BI et DEUST 1 en cours en 2026–2027, M2 et DEUST 2 envisagés pour 2027–2028" width="100%" />
+</picture>
+
+Mon parcours associe deux formations actuelles : **M1 Systèmes d'information et Business Intelligence au Cnam** et **DEUST préparateur en pharmacie en alternance**. Pour **2027–2028**, j'envisage la poursuite en **M2** et en **deuxième année de DEUST**, sous réserve de validation et d'admission. La suite que je vise : travailler dans les logiciels de pharmacie ou des entreprises qui accompagnent les officines.
 
 <details>
-<summary><strong>🎞️ Mon parcours et la suite</strong></summary>
+<summary><strong>Voir les étapes et les outils utilisés</strong></summary>
 
-BTS SIO SLAM → Data & IA → **M1 SI/BI au Cnam**. En parallèle, **DEUST préparateur en pharmacie en alternance**.
+| Période | Étape | Statut |
+| :--- | :--- | :--- |
+| 2024–2025 | BTS SIO, option SLAM | Obtenu en 2025 |
+| 2025–2026 | B3 Data Science & IA à l'EPSI | Formation achevée en 2026 |
+| 2026–2027 | M1 SI/BI au Cnam + DEUST préparateur en pharmacie en alternance | En cours |
+| 2027–2028 | M2 SI/BI + deuxième année de DEUST | Projet de poursuite |
 
-Mon prochain arc : contribuer à des logiciels de santé et de pharmacie qui simplifient vraiment le quotidien.
+**Outils rencontrés dans mes projets :** `Python` · `SQL` · `JavaScript` · `HTML/CSS` · `Streamlit` · `Plotly` · `Docker` · `Figma`.
 
 </details>
 
-<details>
-<summary><strong>🗺️ Mes projets — ouvrir le carnet</strong></summary>
-
-- [🚗 Lokasyon Péyi](https://github.com/Djams0/Maquette_LokasyonPeyi) · Maquette de location entre particuliers, UX/UI et parcours client/propriétaire.
-- [📊 Dashaalia](https://github.com/Djams0/python_samah_bashbord_B3) · Dashboard de données d'interprétariat médical, projet d'équipe.
-- [📚 Formation informatique](https://github.com/Djams0/revision_informatique) · 18 semaines pour apprendre depuis les bases.
-
-</details>
-
-<details>
-<summary><strong>📈 Mon activité GitHub — voir les cartes</strong></summary>
-
-<p align="center">
-  <img alt="Contributions GitHub de Djams0" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Djams0&theme=ayu_mirage" width="100%">
-</p>
-<p align="center">
-  <img alt="Statistiques GitHub de Djams0" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Djams0&theme=ayu_mirage" height="170">
-  <img alt="Langages des dépôts de Djams0" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Djams0&theme=ayu_mirage" height="170">
-</p>
-
-</details>
-
-<details>
-<summary><strong>🍿 Après le générique</strong></summary>
-
-Animés et mangas · musculation · retouche photo · piano en apprentissage 🎹
-
-</details>
+<p align="center"><sub>Clin d'œil aux BD et aux arcs d'anime dans les titres et les tracés ; illustrations originales du profil.</sub></p>

@@ -1,0 +1,48 @@
+{
+  "as_of_utc": "2026-12-11",
+  "year": 2026,
+  "public_repositories_owned": 22,
+  "public_prs_authored": 57,
+  "public_prs_authored_merged": 56,
+  "public_commits_by_month": [
+    40,
+    27,
+    31,
+    13,
+    72,
+    51,
+    0,
+    1,
+    6,
+    0,
+    104,
+    35
+  ],
+  "public_prs_created_by_month": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    40,
+    14
+  ],
+  "methods": {
+    "public_repositories_owned": "GET /users/Djams0 public_repos; includes public forks.",
+    "public_prs_authored": "GitHub public issue search, is:pr author:Djams0 is:public; all repositories.",
+    "public_prs_authored_merged": "Same public issue search with is:merged.",
+    "public_prs_created_by_month": "Public PR search grouped by UTC creation month; current month partial; future months omitted.",
+    "public_commits_by_month": "GitHub public commit search author:Djams0 grouped by author-date in UTC. Search indexes commits on repositories' default branches; other branches and unindexed commits may be absent. Counts can differ from GitHub's contribution calendar."
+  },
+  "sources": {
+    "public_repositories_owned": "https://github.com/Djams0?tab=repositories",
+    "public_prs_authored": "https://github.com/pulls?q=is%3Apr+author%3ADjams0+is%3Apublic",
+    "public_prs_authored_merged": "https://github.com/pulls?q=is%3Apr+author%3ADjams0+is%3Apublic+is%3Amerged",
+    "public_commits_by_month": "https://github.com/search?q=author%3ADjams0&type=commits"
+  }
+}
