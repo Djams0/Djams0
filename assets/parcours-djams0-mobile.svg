@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1010" viewBox="0 0 600 1010" role="img" aria-labelledby="title desc">
+<title id="title">Parcours et projet d&#x27;études de Djamil, version mobile</title><desc id="desc">BTS SIO SLAM acquis 2025, B3 Data et IA achevée 2026, M1 SI/BI et DEUST 1 en cours 2026 à 2027, M2 et DEUST 2 envisagés 2027 à 2028.</desc>
+<defs>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1c2a3d" stroke-width=".7"/></pattern>
+ <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#5a7899" opacity=".4"/></pattern>
+ <linearGradient id="rise" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#ffab77" stop-opacity=".08"/><stop offset="1" stop-color="#ffab77" stop-opacity=".5"/></linearGradient>
+</defs>
+<style>
+ text{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace}
+ .orbit{transform-origin:center;animation:pulse 5s ease-in-out infinite}
+ .dash{stroke-dasharray:6 9;animation:travel 5s linear infinite}
+ .spark{animation:spark 3.8s ease-in-out infinite}
+ @keyframes pulse{50%{opacity:.4;transform:scale(1.025)}}
+ @keyframes travel{to{stroke-dashoffset:-75}}
+ @keyframes spark{50%{opacity:.15}}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="600" height="1010" rx="28" fill="#080c16"/><rect width="600" height="1010" rx="28" fill="url(#grid)" opacity=".38"/>
+
+<text x="25" y="43" font-size="23" fill="#eef3ff" font-weight="700" text-anchor="start" >PARCOURS / PROCHAINS ARCS</text>
+<path class="dash" d="M51 83V877" fill="none" stroke="#6e82a1" stroke-width="3"/>
+<circle cx="51" cy="166" r="9" fill="#ffab77"/>
+<rect x="82" y="88" width="492" height="164" rx="16" fill="#111827" stroke="#263447" stroke-width="1.5"/>
+<rect x="82" y="88" width="5" height="164" rx="2" fill="#ffab77" stroke="#ffab77" stroke-width="1.5"/>
+<text x="101" y="123" font-size="16" fill="#ffab77" font-weight="700" text-anchor="start" >2024–2025 / ACQUIS</text>
+<text x="101" y="167" font-size="21" fill="#eef3ff" font-weight="700" text-anchor="start" >BTS SIO SLAM</text>
+<text x="101" y="204" font-size="15" fill="#93a9c5" font-weight="400" text-anchor="start" >Développement · diplôme obtenu</text>
+<circle cx="51" cy="360" r="9" fill="#aeabff"/>
+<rect x="82" y="282" width="492" height="164" rx="16" fill="#111827" stroke="#263447" stroke-width="1.5"/>
+<rect x="82" y="282" width="5" height="164" rx="2" fill="#aeabff" stroke="#aeabff" stroke-width="1.5"/>
+<text x="101" y="317" font-size="16" fill="#aeabff" font-weight="700" text-anchor="start" >2025–2026 / ACQUIS</text>
+<text x="101" y="361" font-size="21" fill="#eef3ff" font-weight="700" text-anchor="start" >B3 DATA &amp; IA</text>
+<text x="101" y="398" font-size="15" fill="#93a9c5" font-weight="400" text-anchor="start" >EPSI · formation achevée</text>
+<circle cx="51" cy="554" r="9" fill="#7ce4d4"/>
+<rect x="82" y="476" width="492" height="164" rx="16" fill="#111827" stroke="#263447" stroke-width="1.5"/>
+<rect x="82" y="476" width="5" height="164" rx="2" fill="#7ce4d4" stroke="#7ce4d4" stroke-width="1.5"/>
+<text x="101" y="511" font-size="16" fill="#7ce4d4" font-weight="700" text-anchor="start" >2026–2027 / EN COURS</text>
+<text x="101" y="555" font-size="21" fill="#eef3ff" font-weight="700" text-anchor="start" >M1 + DEUST 1</text>
+<text x="101" y="592" font-size="15" fill="#93a9c5" font-weight="400" text-anchor="start" >Cnam SI/BI · pharmacie en alternance</text>
+<circle cx="51" cy="748" r="9" fill="#f4d18c"/>
+<rect x="82" y="670" width="492" height="164" rx="16" fill="#111827" stroke="#263447" stroke-width="1.5"/>
+<rect x="82" y="670" width="5" height="164" rx="2" fill="#f4d18c" stroke="#f4d18c" stroke-width="1.5"/>
+<text x="101" y="705" font-size="16" fill="#f4d18c" font-weight="700" text-anchor="start" >2027–2028 / ENVISAGÉ</text>
+<text x="101" y="749" font-size="21" fill="#eef3ff" font-weight="700" text-anchor="start" >M2 + DEUST 2</text>
+<text x="101" y="786" font-size="15" fill="#93a9c5" font-weight="400" text-anchor="start" >Poursuite sous réserve d&#x27;admission</text>
+<text x="27" y="943" font-size="19" fill="#7ce4d4" font-weight="700" text-anchor="start" >CAP → LOGICIELS DE PHARMACIE</text>
+<text x="27" y="973" font-size="19" fill="#7ce4d4" font-weight="700" text-anchor="start" >ET DE SANTÉ</text>
+</svg>

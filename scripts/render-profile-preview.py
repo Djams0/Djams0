@@ -1,0 +1,256 @@
+#!/usr/bin/env python3
+"""Render self-contained GitHub README illustrations from a dated public snapshot.
+
+Run from the repository root: python3 scripts/render-profile-preview.py
+The JSON is a dated snapshot; regenerate its counts from GitHub before refreshing.
+"""
+from __future__ import annotations
+
+import json
+from html import escape
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = json.loads((ROOT / "data/profile-snapshot.json").read_text(encoding="utf-8"))
+OUT = ROOT / "assets"
+OUT.mkdir(exist_ok=True)
+
+INK = "#080c16"
+PANEL = "#111827"
+LINE = "#263447"
+WHITE = "#eef3ff"
+DIM = "#93a9c5"
+CYAN = "#7ce4d4"
+VIOLET = "#aeabff"
+ORANGE = "#ffab77"
+YELLOW = "#f4d18c"
+
+
+def header(w: int, h: int, title: str, desc: str) -> str:
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="title desc">
+<title id="title">{escape(title)}</title><desc id="desc">{escape(desc)}</desc>
+<defs>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1c2a3d" stroke-width=".7"/></pattern>
+ <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#5a7899" opacity=".4"/></pattern>
+ <linearGradient id="rise" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#ffab77" stop-opacity=".08"/><stop offset="1" stop-color="#ffab77" stop-opacity=".5"/></linearGradient>
+</defs>
+<style>
+ text{{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace}}
+ .orbit{{transform-origin:center;animation:pulse 5s ease-in-out infinite}}
+ .dash{{stroke-dasharray:6 9;animation:travel 5s linear infinite}}
+ .spark{{animation:spark 3.8s ease-in-out infinite}}
+ @keyframes pulse{{50%{{opacity:.4;transform:scale(1.025)}}}}
+ @keyframes travel{{to{{stroke-dashoffset:-75}}}}
+ @keyframes spark{{50%{{opacity:.15}}}}
+ @media(prefers-reduced-motion:reduce){{*{{animation:none!important}}}}
+</style>
+<rect width="{w}" height="{h}" rx="28" fill="{INK}"/><rect width="{w}" height="{h}" rx="28" fill="url(#grid)" opacity=".38"/>
+'''
+
+
+def txt(x: int, y: int, s: str, size: int = 18, color: str = WHITE, weight: int = 400, anchor: str = "start", extra: str = "") -> str:
+    return f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}" font-weight="{weight}" text-anchor="{anchor}" {extra}>{escape(s)}</text>'
+
+
+def rect(x: int, y: int, w: int, h: int, fill: str = PANEL, stroke: str = LINE, radius: int = 16) -> str:
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{radius}" fill="{fill}" stroke="{stroke}" stroke-width="1.5"/>'
+
+
+def line(x1: int, y1: int, x2: int, y2: int, color: str = LINE, width: int = 2, extra: str = "") -> str:
+    return f'<path d="M{x1} {y1}L{x2} {y2}" stroke="{color}" stroke-width="{width}" fill="none" {extra}/>'
+
+
+def close(parts: list[str], name: str) -> None:
+    (OUT / name).write_text("\n".join(parts + ["</svg>"]) + "\n", encoding="utf-8")
+
+
+def dashboard() -> None:
+    parts = [header(1200, 780, "Djams0, activité GitHub et direction professionnelle", "Au 11 décembre 2026 : 21 dépôts publics appartenant au compte, 56 demandes de fusion publiques créées par Djams0, 55 fusionnées ; 40 créées en novembre 2026 et 13 du 1er au 11 décembre. Schéma de compétences conceptuel.")]
+    parts += [rect(0, 0, 1200, 130, "#0c1220", "#0c1220", 28),
+              '<path d="M25 0Q150 160 290 0M985 0Q1100 160 1190 0" fill="none" stroke="#59618c" opacity=".22" stroke-width="2"/>',
+              '<circle cx="1117" cy="73" r="42" fill="none" stroke="#ffab77" stroke-opacity=".25" stroke-width="2"/>',
+              '<circle cx="1117" cy="73" r="30" fill="none" stroke="#7ce4d4" stroke-opacity=".5" stroke-width="2"/>',
+              txt(38, 39, "DJAMS0  /  THE CODE × CARE ARC", 17, CYAN, 700),
+              txt(38, 84, "DES IDÉES AUX SYSTÈMES UTILES.", 34, WHITE, 700),
+              txt(38, 111, "Développement · Data · UX · regard du terrain", 15, DIM),
+              txt(1078, 118, "2026 / PARIS", 13, ORANGE, 700, "end")]
+    metrics = [
+        ("21", "DÉPÔTS PUBLICS", "compte Djams0", CYAN),
+        ("56", "PR PUBLIQUES", "créées par Djams0", VIOLET),
+        ("55", "PR FUSIONNÉES", "parmi les 56 publiques", ORANGE),
+        ("03", "PROJETS À EXPLORER", "sélection ci-dessous", YELLOW),
+    ]
+    for i, (n, label, sub, color) in enumerate(metrics):
+        x = 26 + i * 294
+        parts += [rect(x, 148, 278, 147), rect(x, 148, 4, 147, color, color, 2),
+                  txt(x + 19, 181, label, 15, DIM, 700), txt(x + 19, 246, n, 58, color, 700),
+                  txt(x + 20, 275, sub, 13, DIM)]
+    parts += [rect(26, 313, 759, 395), rect(799, 313, 375, 395),
+              txt(47, 349, "ACTIVITÉ / PR PUBLIQUES CRÉÉES EN 2026", 18, WHITE, 700),
+              txt(47, 374, "JAN → OCT : 0   /   NOV : 40   /   DÉC* : 13", 15, DIM),
+              txt(47, 672, "* DÉCEMBRE PARTIEL AU 11.12.2026", 13, ORANGE),
+              txt(819, 348, "CAPACITÉS CONNECTÉES", 17, WHITE, 700),
+              txt(819, 372, "CARTE D'INTENTION · PAS D'INTÉGRATION", 11, DIM)]
+    baseline = 611
+    for val, lbl in [(0, "0"), (20, "20"), (40, "40")]:
+        y = baseline - val * 5.2
+        parts += [line(82, round(y), 759, round(y), LINE, 1), txt(48, round(y + 5), lbl, 12, DIM)]
+    labels = ["J", "F", "M", "A", "M", "J", "J", "A", "S", "O", "N", "D"]
+    values = DATA["public_prs_created_2026_by_month"]
+    for i, (label, value) in enumerate(zip(labels, values)):
+        x = 92 + i * 56
+        if value:
+            h = round(value * 5.2)
+            color = ORANGE if i == 10 else VIOLET
+            parts += [f'<rect x="{x}" y="{baseline-h}" width="31" height="{h}" rx="5" fill="url(#rise)" stroke="{color}" stroke-width="2"/>',
+                      txt(x + 15, baseline - h - 13, str(value), 18, color, 700, "middle")]
+        else:
+            parts += [f'<circle cx="{x+15}" cy="{baseline-2}" r="3" fill="{DIM}" opacity=".48"/>']
+        parts += [txt(x + 15, 642, label, 13, ORANGE if i == 10 else VIOLET if i == 11 else DIM, 700, "middle")]
+    # Original comic/web motif: lines connect skills as an editorial metaphor.
+    parts += ['<path d="M875 455Q978 392 1093 455M877 549Q978 604 1092 549" fill="none" stroke="#7ce4d4" stroke-opacity=".18" stroke-width="2"/>',
+              '<path class="dash" d="M976 413L866 484L976 574L1104 485Z" fill="none" stroke="#aeabff" stroke-width="2" opacity=".75"/>',
+              '<circle class="orbit" cx="976" cy="490" r="60" fill="#aeabff" opacity=".08"/>',
+              '<circle cx="976" cy="490" r="47" fill="#141c30" stroke="#aeabff" stroke-width="2"/>',
+              txt(976, 488, "CODE ×", 15, WHITE, 700, "middle"), txt(976, 508, "CARE", 17, CYAN, 700, "middle"),
+              txt(847, 431, "DEV", 17, CYAN, 700), txt(1088, 431, "DATA", 17, VIOLET, 700, "end"),
+              txt(847, 591, "UX/UI", 17, ORANGE, 700), txt(1110, 591, "OFFICINE", 17, YELLOW, 700, "end"),
+              txt(819, 678, "OBJECTIF → LOGICIELS DE SANTÉ", 15, CYAN, 700),
+              line(0, 728, 1200, 728),
+              txt(28, 756, "SOURCE : GITHUB · RECHERCHE DE PR PUBLIQUES ET DÉPÔTS DU COMPTE", 12, DIM),
+              txt(1170, 756, DATA["as_of_utc"] + " UTC", 12, CYAN, 700, "end")]
+    close(parts, "dashboard-djams0.svg")
+
+
+def dashboard_mobile() -> None:
+    parts = [header(600, 955, "Activité GitHub de Djams0, version mobile", "Dépôts publics 21, PR publiques créées 56, PR publiques fusionnées 55 au 11 décembre 2026. Graphique : 40 PR en novembre, 13 en décembre partiel.")]
+    parts += [txt(27, 38, "DJAMS0 / CODE × CARE", 17, CYAN, 700),
+              txt(27, 83, "DES SYSTÈMES UTILES.", 28, WHITE, 700),
+              txt(27, 110, "DEV · DATA · UX · OFFICINE", 16, DIM)]
+    metrics = [("21", "DÉPÔTS PUBLICS", CYAN), ("56", "PR PUBLIQUES", VIOLET),
+               ("55", "PR FUSIONNÉES", ORANGE), ("03", "PROJETS PHARES", YELLOW)]
+    for i, (n, label, color) in enumerate(metrics):
+        x = 22 + (i % 2) * 284
+        y = 138 + (i // 2) * 133
+        parts += [rect(x, y, 270, 120), txt(x+16, y+34, label, 15, DIM, 700),
+                  txt(x+16, y+94, n, 51, color, 700)]
+    parts += [rect(22, 415, 556, 352), txt(40, 454, "PR CRÉÉES EN 2026", 19, WHITE, 700),
+              txt(40, 483, "JAN–OCT 0 · NOV 40 · DÉC* 13", 14, DIM),
+              line(65, 695, 548, 695), line(65, 600, 548, 600, LINE, 1), line(65, 505, 548, 505, LINE, 1)]
+    for i, label in enumerate(["J", "F", "M", "A", "M", "J", "J", "A", "S", "O", "N", "D"]):
+        x = 75 + i * 40
+        v = DATA["public_prs_created_2026_by_month"][i]
+        if v:
+            h = round(v * 4.65)
+            color = ORANGE if i == 10 else VIOLET
+            parts += [f'<rect x="{x}" y="{695-h}" width="26" height="{h}" rx="4" fill="url(#rise)" stroke="{color}" stroke-width="2"/>', txt(x+13, 695-h-11, str(v), 15, color, 700, "middle")]
+        else:
+            parts += [f'<circle cx="{x+13}" cy="694" r="2.5" fill="{DIM}"/>']
+        parts += [txt(x+13, 724, label, 12, DIM, 700, "middle")]
+    parts += [txt(41, 749, "* DÉCEMBRE PARTIEL AU 11.12", 12, ORANGE),
+              rect(22, 784, 556, 115), txt(43, 819, "CAP PROFESSIONNEL", 17, CYAN, 700),
+              txt(43, 851, "Code + expérience en officine", 17, WHITE),
+              txt(43, 877, "→ logiciels utiles à la santé", 16, VIOLET),
+              txt(25, 930, "GITHUB PUBLIC · SNAPSHOT 2026-12-11 UTC", 12, DIM)]
+    close(parts, "dashboard-djams0-mobile.svg")
+
+
+def ecosystem() -> None:
+    parts = [header(1200, 780, "Les projets et compétences de Djams0", "Carte conceptuelle : la maquette de location de voiture, le dashboard médical réalisé en équipe, une formation informatique et une expérience en pharmacie sont indépendants. Ils nourrissent un objectif professionnel de logiciels de santé, sans intégration technique existante.")]
+    parts += [txt(40, 54, "PROJETS / CONSTELLATION", 30, WHITE, 700),
+              txt(40, 82, "Projets indépendants · compétences qui se rejoignent · impact documenté", 16, DIM),
+              '<circle cx="600" cy="401" r="214" fill="none" stroke="#263447" stroke-width="2"/>',
+              '<circle cx="600" cy="401" r="150" fill="none" stroke="#263447" stroke-width="2" stroke-dasharray="3 14"/>',
+              '<path class="dash" d="M362 260L524 355M838 260L676 355M362 562L524 446M838 562L676 446" fill="none" stroke="#5d7190" stroke-width="2"/>',
+              '<circle class="orbit" cx="600" cy="400" r="125" fill="#aeabff" opacity=".09"/>',
+              '<circle cx="600" cy="400" r="105" fill="#111c2c" stroke="#aeabff" stroke-width="2"/>',
+              txt(600, 375, "DJAMS0", 34, WHITE, 700, "middle"),
+              txt(600, 408, "CODE × CARE", 20, CYAN, 700, "middle"),
+              txt(600, 443, "projet professionnel", 14, DIM, 400, "middle")]
+    cards = [
+        (36, 140, ORANGE, "01 / LOKASYON PÉYI", "MOBILITÉ · UX · PRODUIT", ["Maquette C2C fonctionnelle", "Parcours client / propriétaire", "Produit distinct, en chantier"], "AUTO"),
+        (826, 140, VIOLET, "02 / DASHAALIA", "DATA · CONTEXTE MÉDICAL", ["Projet d'équipe", "Dashboard Streamlit + Plotly", "Indicateurs d'interprétariat"], "DATA"),
+        (36, 485, CYAN, "03 / FORMATION INFO", "PÉDAGOGIE · TRANSMISSION", ["Parcours guidé de 18 semaines", "Exercices et corrigés", "Apprendre depuis les bases"], "LEARN"),
+        (826, 485, YELLOW, "04 / EXPÉRIENCE OFFICINE", "TERRAIN · PROBLÈME RÉEL", ["Incidents de connexion observés", "Fiche de bonnes pratiques", "Projet tutoré en pharmacie"], "CARE"),
+    ]
+    for x,y,color,title,subtitle,body,tag in cards:
+        parts += [rect(x,y,338,228), rect(x,y,5,228,color,color,3),
+                  txt(x+22,y+40,title,18,color,700), txt(x+22,y+71,subtitle,12,DIM,700),
+                  line(x+22,y+89,x+316,y+89,LINE,1),
+                  *[txt(x+22,y+122+j*28,b,15,WHITE) for j,b in enumerate(body)],
+                  txt(x+314,y+208,tag,13,color,700,"end")]
+    parts += [line(0,730,1200,730),
+              txt(39,758,"LIENS = TRANSFERT DE COMPÉTENCES · LES PRODUITS NE SONT PAS CONNECTÉS ENTRE EUX",12,DIM)]
+    close(parts,"ecosysteme-djams0.svg")
+
+
+def ecosystem_mobile() -> None:
+    parts = [header(600, 1200, "Projets de Djams0, version mobile", "Quatre expériences indépendantes : Lokasyon Péyi, Dashaalia, Formation informatique et projet tutoré en officine ; elles nourrissent un projet professionnel dans les logiciels de santé.")]
+    parts += [txt(25,43,"PROJETS / CONSTELLATION",23,WHITE,700),
+              txt(25,73,"QUATRE EXPÉRIENCES, UN CAP",16,DIM)]
+    cards = [
+        (100,ORANGE,"01 / LOKASYON PÉYI",["Maquette C2C fonctionnelle","Parcours client / propriétaire","Mobilité · UX · produit"]),
+        (344,VIOLET,"02 / DASHAALIA",["Projet d'équipe","Dashboard Streamlit + Plotly","Data · contexte médical"]),
+        (588,CYAN,"03 / FORMATION INFO",["Parcours guidé de 18 semaines","Exercices et corrigés","Pédagogie · transmission"]),
+        (832,YELLOW,"04 / EXPÉRIENCE OFFICINE",["Incidents de connexion observés","Fiche de bonnes pratiques","Terrain · projet tutoré"]),
+    ]
+    for y,color,title,body in cards:
+        parts += [rect(23,y,554,216),rect(23,y,5,216,color,color,3),
+                  txt(43,y+38,title,20,color,700),
+                  *[txt(43,y+86+j*32,b,17,WHITE if j<2 else DIM) for j,b in enumerate(body)]]
+    parts += [txt(300,1098,"CAP → LOGICIELS DE SANTÉ",21,CYAN,700,"middle"),
+              txt(300,1131,"Liens de compétences, projets séparés",16,DIM,400,"middle"),
+              txt(26,1174,"CARTE CONCEPTUELLE · PAS D'INTÉGRATION",12,DIM)]
+    close(parts,"ecosysteme-djams0-mobile.svg")
+
+
+def timeline() -> None:
+    parts = [header(1200, 460, "Parcours et projets d'études de Djamil", "2024 à 2025 : BTS SIO SLAM ; 2025 à 2026 : B3 Data Science et IA ; 2026 à 2027 : M1 Systèmes d'information et Business Intelligence au Cnam, première année de DEUST préparateur en pharmacie en alternance ; 2027 à 2028 envisagé : M2 et deuxième année de DEUST ; objectif : logiciels de santé et de pharmacie.")]
+    parts += [txt(38,49,"PARCOURS / LES PROCHAINS ARCS",28,WHITE,700),
+              txt(38,77,"Diplômes obtenus, formations en cours et étapes envisagées",16,DIM),
+              '<path class="dash" d="M95 339H1100" stroke="#6e82a1" stroke-width="3" fill="none"/>']
+    stages = [
+        (37,ORANGE,"2024–2025","BTS SIO SLAM",["Développement", "Diplôme obtenu"],"ACQUIS"),
+        (329,VIOLET,"2025–2026","B3 DATA & IA",["EPSI · data science", "Formation achevée"],"ACQUIS"),
+        (621,CYAN,"2026–2027","M1 + DEUST 1",["Cnam SI/BI · alternance", "Pharmacie · en cours"],"EN COURS"),
+        (913,YELLOW,"2027–2028","M2 + DEUST 2",["Poursuite envisagée", "Sous réserve d'admission"],"PROJETÉ"),
+    ]
+    for x,color,year,title,lines,status in stages:
+        parts += [rect(x,120,250,184),rect(x,120,250,4,color,color,2),
+                  txt(x+17,152,year,17,color,700),txt(x+17,190,title,19,WHITE,700),
+                  txt(x+17,222,lines[0],14,DIM),txt(x+17,247,lines[1],14,DIM),
+                  txt(x+17,282,status,12,color,700),
+                  f'<circle cx="{x+125}" cy="339" r="9" fill="{color}"/>']
+    parts += [rect(38,377,1124,55,"#171e30","#495879",12),
+              txt(56,412,"PROCHAIN CHAPITRE → CONTRIBUER AUX LOGICIELS DE PHARMACIE ET DE SANTÉ",17,CYAN,700)]
+    close(parts,"parcours-djams0.svg")
+
+
+def timeline_mobile() -> None:
+    parts = [header(600, 1010, "Parcours et projet d'études de Djamil, version mobile", "BTS SIO SLAM acquis 2025, B3 Data et IA achevée 2026, M1 SI/BI et DEUST 1 en cours 2026 à 2027, M2 et DEUST 2 envisagés 2027 à 2028.")]
+    parts += [txt(25,43,"PARCOURS / PROCHAINS ARCS",23,WHITE,700),
+              '<path class="dash" d="M51 83V877" fill="none" stroke="#6e82a1" stroke-width="3"/>']
+    stages = [
+        (88,ORANGE,"2024–2025 / ACQUIS","BTS SIO SLAM","Développement · diplôme obtenu"),
+        (282,VIOLET,"2025–2026 / ACQUIS","B3 DATA & IA","EPSI · formation achevée"),
+        (476,CYAN,"2026–2027 / EN COURS","M1 + DEUST 1","Cnam SI/BI · pharmacie en alternance"),
+        (670,YELLOW,"2027–2028 / ENVISAGÉ","M2 + DEUST 2","Poursuite sous réserve d'admission"),
+    ]
+    for y,color,label,title,desc in stages:
+        parts += [f'<circle cx="51" cy="{y+78}" r="9" fill="{color}"/>',
+                  rect(82,y,492,164),rect(82,y,5,164,color,color,2),
+                  txt(101,y+35,label,16,color,700),txt(101,y+79,title,21,WHITE,700),
+                  txt(101,y+116,desc,15,DIM)]
+    parts += [txt(27,943,"CAP → LOGICIELS DE PHARMACIE",19,CYAN,700),
+              txt(27,973,"ET DE SANTÉ",19,CYAN,700)]
+    close(parts,"parcours-djams0-mobile.svg")
+
+
+if __name__ == "__main__":
+    dashboard()
+    dashboard_mobile()
+    ecosystem()
+    ecosystem_mobile()
+    timeline()
+    timeline_mobile()
+    print("Rendered 6 SVG images from data/profile-snapshot.json")

@@ -1,0 +1,18 @@
+{
+  "as_of_utc": "2026-12-11",
+  "public_repositories_owned": 21,
+  "public_prs_authored": 56,
+  "public_prs_authored_merged": 55,
+  "public_prs_created_2026_by_month": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 40, 13],
+  "methods": {
+    "public_repositories_owned": "GitHub repository listing filtered to owner Djams0 and public visibility; includes empty repositories.",
+    "public_prs_authored": "GitHub issue search: author:Djams0 type:pr is:public; all public repositories, not just owned repositories.",
+    "public_prs_authored_merged": "GitHub issue search: author:Djams0 type:pr is:public is:merged.",
+    "public_prs_created_2026_by_month": "Same public authored PR search with created:YYYY-MM-01..YYYY-MM-lastday, 2026-12 partial through snapshot date."
+  },
+  "sources": {
+    "public_repositories_owned": "https://github.com/Djams0?tab=repositories",
+    "public_prs_authored": "https://github.com/pulls?q=is%3Apr+author%3ADjams0+is%3Apublic",
+    "public_prs_authored_merged": "https://github.com/pulls?q=is%3Apr+author%3ADjams0+is%3Apublic+is%3Amerged"
+  }
+}

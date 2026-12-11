@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+<title id="title">Djams0, activité GitHub et direction professionnelle</title><desc id="desc">Au 11 décembre 2026 : 21 dépôts publics appartenant au compte, 56 demandes de fusion publiques créées par Djams0, 55 fusionnées ; 40 créées en novembre 2026 et 13 du 1er au 11 décembre. Schéma de compétences conceptuel.</desc>
+<defs>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1c2a3d" stroke-width=".7"/></pattern>
+ <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#5a7899" opacity=".4"/></pattern>
+ <linearGradient id="rise" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#ffab77" stop-opacity=".08"/><stop offset="1" stop-color="#ffab77" stop-opacity=".5"/></linearGradient>
+</defs>
+<style>
+ text{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace}
+ .orbit{transform-origin:center;animation:pulse 5s ease-in-out infinite}
+ .dash{stroke-dasharray:6 9;animation:travel 5s linear infinite}
+ .spark{animation:spark 3.8s ease-in-out infinite}
+ @keyframes pulse{50%{opacity:.4;transform:scale(1.025)}}
+ @keyframes travel{to{stroke-dashoffset:-75}}
+ @keyframes spark{50%{opacity:.15}}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1200" height="780" rx="28" fill="#080c16"/><rect width="1200" height="780" rx="28" fill="url(#grid)" opacity=".38"/>
+
+<rect x="0" y="0" width="1200" height="130" rx="28" fill="#0c1220" stroke="#0c1220" stroke-width="1.5"/>
+<path d="M25 0Q150 160 290 0M985 0Q1100 160 1190 0" fill="none" stroke="#59618c" opacity=".22" stroke-width="2"/>
+<circle cx="1117" cy="73" r="42" fill="none" stroke="#ffab77" stroke-opacity=".25" stroke-width="2"/>
+<circle cx="1117" cy="73" r="30" fill="none" stroke="#7ce4d4" stroke-opacity=".5" stroke-width="2"/>
+<text x="38" y="39" font-size="17" fill="#7ce4d4" font-weight="700" text-anchor="start" >DJAMS0  /  THE CODE × CARE ARC</text>
+<text x="38" y="84" font-size="34" fill="#eef3ff" font-weight="700" text-anchor="start" >DES IDÉES AUX SYSTÈMES UTILES.</text>
+<text x="38" y="111" font-size="15" fill="#93a9c5" font-weight="400" text-anchor="start" >Développement · Data · UX · regard du terrain</text>
+<text x="1078" y="118" font-size="13" fill="#ffab77" font-weight="700" text-anchor="end" >2026 / PARIS</text>
+<rect x="26" y="148" width="278" height="147" rx="16" fill="#111827" stroke="#263447" stroke-width="1.5"/>
+<rect x="26" y="148" width="4" height="147" rx="2" fill="#7ce4d4" stroke="#7ce4d4" stroke-width="1.5"/>
+<text x="45" y="181" font-size="15" fill="#93a9c5" font-weight="700" text-anchor="start" >DÉPÔTS PUBLICS</text>
+<text x="45" y="246" font-size="58" fill="#7ce4d4" font-weight="700" text-anchor="start" >21</text>
+<text x="46" y="275" font-size="13" fill="#93a9c5" font-weight="400" text-anchor="start" >compte Djams0</text>
+<rect x="320" y="148" width="278" height="147" rx="16" fill="#111827" stroke="#263447" stroke-width="1.5"/>
+<rect x="320" y="148" width="4" height="147" rx="2" fill="#aeabff" stroke="#aeabff" stroke-width="1.5"/>
+<text x="339" y="181" font-size="15" fill="#93a9c5" font-weight="700" text-anchor="start" >PR PUBLIQUES</text>
+<text x="339" y="246" font-size="58" fill="#aeabff" font-weight="700" text-anchor="start" >56</text>
+<text x="340" y="275" font-size="13" fill="#93a9c5" font-weight="400" text-anchor="start" >créées par Djams0</text>
+<rect x="614" y="148" width="278" height="147" rx="16" fill="#111827" stroke="#263447" stroke-width="1.5"/>
+<rect x="614" y="148" width="4" height="147" rx="2" fill="#ffab77" stroke="#ffab77" stroke-width="1.5"/>
+<text x="633" y="181" font-size="15" fill="#93a9c5" font-weight="700" text-anchor="start" >PR FUSIONNÉES</text>
+<text x="633" y="246" font-size="58" fill="#ffab77" font-weight="700" text-anchor="start" >55</text>
+<text x="634" y="275" font-size="13" fill="#93a9c5" font-weight="400" text-anchor="start" >parmi les 56 publiques</text>
+<rect x="908" y="148" width="278" height="147" rx="16" fill="#111827" stroke="#263447" stroke-width="1.5"/>
+<rect x="908" y="148" width="4" height="147" rx="2" fill="#f4d18c" stroke="#f4d18c" stroke-width="1.5"/>
+<text x="927" y="181" font-size="15" fill="#93a9c5" font-weight="700" text-anchor="start" >PROJETS À EXPLORER</text>
+<text x="927" y="246" font-size="58" fill="#f4d18c" font-weight="700" text-anchor="start" >03</text>
+<text x="928" y="275" font-size="13" fill="#93a9c5" font-weight="400" text-anchor="start" >sélection ci-dessous</text>
+<rect x="26" y="313" width="759" height="395" rx="16" fill="#111827" stroke="#263447" stroke-width="1.5"/>
+<rect x="799" y="313" width="375" height="395" rx="16" fill="#111827" stroke="#263447" stroke-width="1.5"/>
+<text x="47" y="349" font-size="18" fill="#eef3ff" font-weight="700" text-anchor="start" >ACTIVITÉ / PR PUBLIQUES CRÉÉES EN 2026</text>
+<text x="47" y="374" font-size="15" fill="#93a9c5" font-weight="400" text-anchor="start" >JAN → OCT : 0   /   NOV : 40   /   DÉC* : 13</text>
+<text x="47" y="672" font-size="13" fill="#ffab77" font-weight="400" text-anchor="start" >* DÉCEMBRE PARTIEL AU 11.12.2026</text>
+<text x="819" y="348" font-size="17" fill="#eef3ff" font-weight="700" text-anchor="start" >CAPACITÉS CONNECTÉES</text>
+<text x="819" y="372" font-size="11" fill="#93a9c5" font-weight="400" text-anchor="start" >CARTE D&#x27;INTENTION · PAS D&#x27;INTÉGRATION</text>
+<path d="M82 611L759 611" stroke="#263447" stroke-width="1" fill="none" />
+<text x="48" y="616" font-size="12" fill="#93a9c5" font-weight="400" text-anchor="start" >0</text>
+<path d="M82 507L759 507" stroke="#263447" stroke-width="1" fill="none" />
+<text x="48" y="512" font-size="12" fill="#93a9c5" font-weight="400" text-anchor="start" >20</text>
+<path d="M82 403L759 403" stroke="#263447" stroke-width="1" fill="none" />
+<text x="48" y="408" font-size="12" fill="#93a9c5" font-weight="400" text-anchor="start" >40</text>
+<circle cx="107" cy="609" r="3" fill="#93a9c5" opacity=".48"/>
+<text x="107" y="642" font-size="13" fill="#93a9c5" font-weight="700" text-anchor="middle" >J</text>
+<circle cx="163" cy="609" r="3" fill="#93a9c5" opacity=".48"/>
+<text x="163" y="642" font-size="13" fill="#93a9c5" font-weight="700" text-anchor="middle" >F</text>
+<circle cx="219" cy="609" r="3" fill="#93a9c5" opacity=".48"/>
+<text x="219" y="642" font-size="13" fill="#93a9c5" font-weight="700" text-anchor="middle" >M</text>
+<circle cx="275" cy="609" r="3" fill="#93a9c5" opacity=".48"/>
+<text x="275" y="642" font-size="13" fill="#93a9c5" font-weight="700" text-anchor="middle" >A</text>
+<circle cx="331" cy="609" r="3" fill="#93a9c5" opacity=".48"/>
+<text x="331" y="642" font-size="13" fill="#93a9c5" font-weight="700" text-anchor="middle" >M</text>
+<circle cx="387" cy="609" r="3" fill="#93a9c5" opacity=".48"/>
+<text x="387" y="642" font-size="13" fill="#93a9c5" font-weight="700" text-anchor="middle" >J</text>
+<circle cx="443" cy="609" r="3" fill="#93a9c5" opacity=".48"/>
+<text x="443" y="642" font-size="13" fill="#93a9c5" font-weight="700" text-anchor="middle" >J</text>
+<circle cx="499" cy="609" r="3" fill="#93a9c5" opacity=".48"/>
+<text x="499" y="642" font-size="13" fill="#93a9c5" font-weight="700" text-anchor="middle" >A</text>
+<circle cx="555" cy="609" r="3" fill="#93a9c5" opacity=".48"/>
+<text x="555" y="642" font-size="13" fill="#93a9c5" font-weight="700" text-anchor="middle" >S</text>
+<circle cx="611" cy="609" r="3" fill="#93a9c5" opacity=".48"/>
+<text x="611" y="642" font-size="13" fill="#93a9c5" font-weight="700" text-anchor="middle" >O</text>
+<rect x="652" y="403" width="31" height="208" rx="5" fill="url(#rise)" stroke="#ffab77" stroke-width="2"/>
+<text x="667" y="390" font-size="18" fill="#ffab77" font-weight="700" text-anchor="middle" >40</text>
+<text x="667" y="642" font-size="13" fill="#ffab77" font-weight="700" text-anchor="middle" >N</text>
+<rect x="708" y="543" width="31" height="68" rx="5" fill="url(#rise)" stroke="#aeabff" stroke-width="2"/>
+<text x="723" y="530" font-size="18" fill="#aeabff" font-weight="700" text-anchor="middle" >13</text>
+<text x="723" y="642" font-size="13" fill="#aeabff" font-weight="700" text-anchor="middle" >D</text>
+<path d="M875 455Q978 392 1093 455M877 549Q978 604 1092 549" fill="none" stroke="#7ce4d4" stroke-opacity=".18" stroke-width="2"/>
+<path class="dash" d="M976 413L866 484L976 574L1104 485Z" fill="none" stroke="#aeabff" stroke-width="2" opacity=".75"/>
+<circle class="orbit" cx="976" cy="490" r="60" fill="#aeabff" opacity=".08"/>
+<circle cx="976" cy="490" r="47" fill="#141c30" stroke="#aeabff" stroke-width="2"/>
+<text x="976" y="488" font-size="15" fill="#eef3ff" font-weight="700" text-anchor="middle" >CODE ×</text>
+<text x="976" y="508" font-size="17" fill="#7ce4d4" font-weight="700" text-anchor="middle" >CARE</text>
+<text x="847" y="431" font-size="17" fill="#7ce4d4" font-weight="700" text-anchor="start" >DEV</text>
+<text x="1088" y="431" font-size="17" fill="#aeabff" font-weight="700" text-anchor="end" >DATA</text>
+<text x="847" y="591" font-size="17" fill="#ffab77" font-weight="700" text-anchor="start" >UX/UI</text>
+<text x="1110" y="591" font-size="17" fill="#f4d18c" font-weight="700" text-anchor="end" >OFFICINE</text>
+<text x="819" y="678" font-size="15" fill="#7ce4d4" font-weight="700" text-anchor="start" >OBJECTIF → LOGICIELS DE SANTÉ</text>
+<path d="M0 728L1200 728" stroke="#263447" stroke-width="2" fill="none" />
+<text x="28" y="756" font-size="12" fill="#93a9c5" font-weight="400" text-anchor="start" >SOURCE : GITHUB · RECHERCHE DE PR PUBLIQUES ET DÉPÔTS DU COMPTE</text>
+<text x="1170" y="756" font-size="12" fill="#7ce4d4" font-weight="700" text-anchor="end" >2026-12-11 UTC</text>
+</svg>
