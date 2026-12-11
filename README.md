@@ -29,12 +29,13 @@ Mes projets répondent à des problèmes différents. Leurs liens représentent 
 
 <picture>
   <source media="(max-width: 700px)" srcset="assets/ecosysteme-djams0-mobile.svg" />
-  <img src="assets/ecosysteme-djams0.svg" alt="Carte de quatre expériences indépendantes : Lokasyon Péyi, Dashaalia, Formation informatique et travail en officine, réunies par l'objectif professionnel de logiciels de santé" width="100%" />
+  <img src="assets/ecosysteme-djams0.svg" alt="Carte de cinq expériences indépendantes : Lokasyon Péyi, ObRail Europe, Dashaalia, Formation informatique et travail en officine, réunies par l'objectif professionnel de logiciels de santé" width="100%" />
 </picture>
 
 | Projet / terrain | Ce qui existe aujourd'hui | Ce que cela apporte à mon parcours |
 | :--- | :--- | :--- |
 | [**Lokasyon Péyi · maquette**](https://github.com/Djams0/Maquette_LokasyonPeyi) | Démonstrateur fonctionnel de location de voitures entre particuliers en Guadeloupe : recherches, parcours locataire et propriétaire, administration et scénarios fictifs. | Concevoir une interface compréhensible, documenter des parcours complets et vérifier leur fonctionnement. **Ce n'est pas une plateforme commerciale en production.** |
+| [**ObRail Europe · MSPR B3**](https://github.com/Oggye/MSPR_1_B3) | Projet collectif de prévision de fréquentation ferroviaire : chaîne de données, modèles ML, API, interface et supervision. Dépôt hébergé chez `Oggye`. | **Chef de groupe** : coordination d'une équipe de cinq et contribution au projet. [208 commits sur `main` attribués à mon compte](https://github.com/Oggye/MSPR_1_B3/commits/main/?author=Djams0) lors du relevé du 11 décembre 2026. Le rôle de chef de groupe décrit mon travail, il n'est pas déduit du nombre de commits. |
 | [**Dashaalia · dashboard**](https://github.com/Djams0/python_samah_bashbord_B3) | Projet d'équipe de visualisation des données de sessions d'interprétariat médical, réalisé avec Python, Streamlit et Plotly. | Transformer des données en indicateurs, filtres et graphiques utiles à la lecture. Les « insights IA » du dépôt sont des règles simulées, pas un LLM en production. |
 | [**Formation informatique**](https://github.com/Djams0/revision_informatique) | Parcours débutant de 18 semaines avec cours, exercices, projets guidés et corrigés. | Expliquer des notions techniques simplement et construire une progression pédagogique. |
 | **Expérience en officine** | Observation d'incidents de connexion des postes et préparation d'une fiche de bonnes pratiques dans le cadre de mon projet tutoré. | Comprendre les contraintes quotidiennes d'une pharmacie et traduire un problème de terrain en procédure claire. Aucun accès aux données des patients n'est publié ici. |

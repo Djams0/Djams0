@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
-<title id="title">Les projets et compétences de Djams0</title><desc id="desc">Carte conceptuelle : la maquette de location de voiture, le dashboard médical réalisé en équipe, une formation informatique et une expérience en pharmacie sont indépendants. Ils nourrissent un objectif professionnel de logiciels de santé, sans intégration technique existante.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1040" viewBox="0 0 1200 1040" role="img" aria-labelledby="title desc">
+<title id="title">Les projets et compétences de Djams0</title><desc id="desc">Carte conceptuelle : la maquette de location de voiture, le projet collectif ObRail Europe dirigé par Djamil, le dashboard médical, la formation informatique et une expérience en pharmacie sont indépendants. Ils nourrissent un objectif professionnel de logiciels de santé, sans intégration technique existante.</desc>
 <defs>
  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1c2a3d" stroke-width=".7"/></pattern>
  <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#5a7899" opacity=".4"/></pattern>
@@ -15,7 +15,7 @@
  @keyframes spark{50%{opacity:.15}}
  @media(prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
-<rect width="1200" height="780" rx="28" fill="#080c16"/><rect width="1200" height="780" rx="28" fill="url(#grid)" opacity=".38"/>
+<rect width="1200" height="1040" rx="28" fill="#080c16"/><rect width="1200" height="1040" rx="28" fill="url(#grid)" opacity=".38"/>
 
 <text x="40" y="54" font-size="30" fill="#eef3ff" font-weight="700" text-anchor="start" >PROJETS / CONSTELLATION</text>
 <text x="40" y="82" font-size="16" fill="#93a9c5" font-weight="400" text-anchor="start" >Projets indépendants · compétences qui se rejoignent · impact documenté</text>
@@ -38,31 +38,40 @@
 <text x="350" y="348" font-size="13" fill="#ffab77" font-weight="700" text-anchor="end" >AUTO</text>
 <rect x="826" y="140" width="338" height="228" rx="16" fill="#111827" stroke="#263447" stroke-width="1.5"/>
 <rect x="826" y="140" width="5" height="228" rx="3" fill="#aeabff" stroke="#aeabff" stroke-width="1.5"/>
-<text x="848" y="180" font-size="18" fill="#aeabff" font-weight="700" text-anchor="start" >02 / DASHAALIA</text>
-<text x="848" y="211" font-size="12" fill="#93a9c5" font-weight="700" text-anchor="start" >DATA · CONTEXTE MÉDICAL</text>
+<text x="848" y="180" font-size="18" fill="#aeabff" font-weight="700" text-anchor="start" >02 / OBRAIL EUROPE</text>
+<text x="848" y="211" font-size="12" fill="#93a9c5" font-weight="700" text-anchor="start" >COORDINATION · ML · DATA</text>
 <path d="M848 229L1142 229" stroke="#263447" stroke-width="1" fill="none" />
-<text x="848" y="262" font-size="15" fill="#eef3ff" font-weight="400" text-anchor="start" >Projet d&#x27;équipe</text>
-<text x="848" y="290" font-size="15" fill="#eef3ff" font-weight="400" text-anchor="start" >Dashboard Streamlit + Plotly</text>
-<text x="848" y="318" font-size="15" fill="#eef3ff" font-weight="400" text-anchor="start" >Indicateurs d&#x27;interprétariat</text>
-<text x="1140" y="348" font-size="13" fill="#aeabff" font-weight="700" text-anchor="end" >DATA</text>
+<text x="848" y="262" font-size="15" fill="#eef3ff" font-weight="400" text-anchor="start" >Chef de groupe · équipe de cinq</text>
+<text x="848" y="290" font-size="15" fill="#eef3ff" font-weight="400" text-anchor="start" >Pipeline ETL → ML → API → front</text>
+<text x="848" y="318" font-size="15" fill="#eef3ff" font-weight="400" text-anchor="start" >208 commits sur main attribués</text>
+<text x="1140" y="348" font-size="13" fill="#aeabff" font-weight="700" text-anchor="end" >LEAD</text>
 <rect x="36" y="485" width="338" height="228" rx="16" fill="#111827" stroke="#263447" stroke-width="1.5"/>
 <rect x="36" y="485" width="5" height="228" rx="3" fill="#7ce4d4" stroke="#7ce4d4" stroke-width="1.5"/>
-<text x="58" y="525" font-size="18" fill="#7ce4d4" font-weight="700" text-anchor="start" >03 / FORMATION INFO</text>
-<text x="58" y="556" font-size="12" fill="#93a9c5" font-weight="700" text-anchor="start" >PÉDAGOGIE · TRANSMISSION</text>
+<text x="58" y="525" font-size="18" fill="#7ce4d4" font-weight="700" text-anchor="start" >03 / DASHAALIA</text>
+<text x="58" y="556" font-size="12" fill="#93a9c5" font-weight="700" text-anchor="start" >DATA · CONTEXTE MÉDICAL</text>
 <path d="M58 574L352 574" stroke="#263447" stroke-width="1" fill="none" />
-<text x="58" y="607" font-size="15" fill="#eef3ff" font-weight="400" text-anchor="start" >Parcours guidé de 18 semaines</text>
-<text x="58" y="635" font-size="15" fill="#eef3ff" font-weight="400" text-anchor="start" >Exercices et corrigés</text>
-<text x="58" y="663" font-size="15" fill="#eef3ff" font-weight="400" text-anchor="start" >Apprendre depuis les bases</text>
-<text x="350" y="693" font-size="13" fill="#7ce4d4" font-weight="700" text-anchor="end" >LEARN</text>
+<text x="58" y="607" font-size="15" fill="#eef3ff" font-weight="400" text-anchor="start" >Projet d&#x27;équipe</text>
+<text x="58" y="635" font-size="15" fill="#eef3ff" font-weight="400" text-anchor="start" >Dashboard Streamlit + Plotly</text>
+<text x="58" y="663" font-size="15" fill="#eef3ff" font-weight="400" text-anchor="start" >Indicateurs d&#x27;interprétariat</text>
+<text x="350" y="693" font-size="13" fill="#7ce4d4" font-weight="700" text-anchor="end" >DATA</text>
 <rect x="826" y="485" width="338" height="228" rx="16" fill="#111827" stroke="#263447" stroke-width="1.5"/>
 <rect x="826" y="485" width="5" height="228" rx="3" fill="#f4d18c" stroke="#f4d18c" stroke-width="1.5"/>
-<text x="848" y="525" font-size="18" fill="#f4d18c" font-weight="700" text-anchor="start" >04 / EXPÉRIENCE OFFICINE</text>
-<text x="848" y="556" font-size="12" fill="#93a9c5" font-weight="700" text-anchor="start" >TERRAIN · PROBLÈME RÉEL</text>
+<text x="848" y="525" font-size="18" fill="#f4d18c" font-weight="700" text-anchor="start" >04 / FORMATION INFO</text>
+<text x="848" y="556" font-size="12" fill="#93a9c5" font-weight="700" text-anchor="start" >PÉDAGOGIE · TRANSMISSION</text>
 <path d="M848 574L1142 574" stroke="#263447" stroke-width="1" fill="none" />
-<text x="848" y="607" font-size="15" fill="#eef3ff" font-weight="400" text-anchor="start" >Incidents de connexion observés</text>
-<text x="848" y="635" font-size="15" fill="#eef3ff" font-weight="400" text-anchor="start" >Fiche de bonnes pratiques</text>
-<text x="848" y="663" font-size="15" fill="#eef3ff" font-weight="400" text-anchor="start" >Projet tutoré en pharmacie</text>
-<text x="1140" y="693" font-size="13" fill="#f4d18c" font-weight="700" text-anchor="end" >CARE</text>
-<path d="M0 730L1200 730" stroke="#263447" stroke-width="2" fill="none" />
-<text x="39" y="758" font-size="12" fill="#93a9c5" font-weight="400" text-anchor="start" >LIENS = TRANSFERT DE COMPÉTENCES · LES PRODUITS NE SONT PAS CONNECTÉS ENTRE EUX</text>
+<text x="848" y="607" font-size="15" fill="#eef3ff" font-weight="400" text-anchor="start" >Parcours guidé de 18 semaines</text>
+<text x="848" y="635" font-size="15" fill="#eef3ff" font-weight="400" text-anchor="start" >Exercices et corrigés</text>
+<text x="848" y="663" font-size="15" fill="#eef3ff" font-weight="400" text-anchor="start" >Apprendre depuis les bases</text>
+<text x="1140" y="693" font-size="13" fill="#f4d18c" font-weight="700" text-anchor="end" >LEARN</text>
+<path class="dash" d="M600 507V741" fill="none" stroke="#5d7190" stroke-width="2"/>
+<rect x="380" y="748" width="440" height="216" rx="16" fill="#111827" stroke="#263447" stroke-width="1.5"/>
+<rect x="380" y="748" width="5" height="216" rx="3" fill="#f4d18c" stroke="#f4d18c" stroke-width="1.5"/>
+<text x="402" y="786" font-size="18" fill="#f4d18c" font-weight="700" text-anchor="start" >05 / EXPÉRIENCE OFFICINE</text>
+<text x="402" y="813" font-size="12" fill="#93a9c5" font-weight="700" text-anchor="start" >TERRAIN · PROBLÈME RÉEL</text>
+<path d="M402 830L799 830" stroke="#263447" stroke-width="1" fill="none" />
+<text x="402" y="858" font-size="15" fill="#eef3ff" font-weight="400" text-anchor="start" >Incidents de connexion observés</text>
+<text x="402" y="888" font-size="15" fill="#eef3ff" font-weight="400" text-anchor="start" >Fiche de bonnes pratiques</text>
+<text x="402" y="918" font-size="15" fill="#eef3ff" font-weight="400" text-anchor="start" >Projet tutoré en pharmacie</text>
+<path d="M0 991L1200 991" stroke="#263447" stroke-width="2" fill="none" />
+<text x="39" y="1019" font-size="12" fill="#93a9c5" font-weight="400" text-anchor="start" >LIENS = TRANSFERT DE COMPÉTENCES · PRODUITS INDÉPENDANTS</text>
 </svg>

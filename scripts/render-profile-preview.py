@@ -78,7 +78,7 @@ def dashboard() -> None:
         ("21", "DÉPÔTS PUBLICS", "compte Djams0", CYAN),
         ("56", "PR PUBLIQUES", "créées par Djams0", VIOLET),
         ("55", "PR FUSIONNÉES", "parmi les 56 publiques", ORANGE),
-        ("03", "PROJETS À EXPLORER", "sélection ci-dessous", YELLOW),
+        ("04", "PROJETS À EXPLORER", "sélection ci-dessous", YELLOW),
     ]
     for i, (n, label, sub, color) in enumerate(metrics):
         x = 26 + i * 294
@@ -128,7 +128,7 @@ def dashboard_mobile() -> None:
               txt(27, 83, "DES SYSTÈMES UTILES.", 28, WHITE, 700),
               txt(27, 110, "DEV · DATA · UX · OFFICINE", 16, DIM)]
     metrics = [("21", "DÉPÔTS PUBLICS", CYAN), ("56", "PR PUBLIQUES", VIOLET),
-               ("55", "PR FUSIONNÉES", ORANGE), ("03", "PROJETS PHARES", YELLOW)]
+               ("55", "PR FUSIONNÉES", ORANGE), ("04", "PROJETS PHARES", YELLOW)]
     for i, (n, label, color) in enumerate(metrics):
         x = 22 + (i % 2) * 284
         y = 138 + (i // 2) * 133
@@ -156,7 +156,7 @@ def dashboard_mobile() -> None:
 
 
 def ecosystem() -> None:
-    parts = [header(1200, 780, "Les projets et compétences de Djams0", "Carte conceptuelle : la maquette de location de voiture, le dashboard médical réalisé en équipe, une formation informatique et une expérience en pharmacie sont indépendants. Ils nourrissent un objectif professionnel de logiciels de santé, sans intégration technique existante.")]
+    parts = [header(1200, 1040, "Les projets et compétences de Djams0", "Carte conceptuelle : la maquette de location de voiture, le projet collectif ObRail Europe dirigé par Djamil, le dashboard médical, la formation informatique et une expérience en pharmacie sont indépendants. Ils nourrissent un objectif professionnel de logiciels de santé, sans intégration technique existante.")]
     parts += [txt(40, 54, "PROJETS / CONSTELLATION", 30, WHITE, 700),
               txt(40, 82, "Projets indépendants · compétences qui se rejoignent · impact documenté", 16, DIM),
               '<circle cx="600" cy="401" r="214" fill="none" stroke="#263447" stroke-width="2"/>',
@@ -169,9 +169,9 @@ def ecosystem() -> None:
               txt(600, 443, "projet professionnel", 14, DIM, 400, "middle")]
     cards = [
         (36, 140, ORANGE, "01 / LOKASYON PÉYI", "MOBILITÉ · UX · PRODUIT", ["Maquette C2C fonctionnelle", "Parcours client / propriétaire", "Produit distinct, en chantier"], "AUTO"),
-        (826, 140, VIOLET, "02 / DASHAALIA", "DATA · CONTEXTE MÉDICAL", ["Projet d'équipe", "Dashboard Streamlit + Plotly", "Indicateurs d'interprétariat"], "DATA"),
-        (36, 485, CYAN, "03 / FORMATION INFO", "PÉDAGOGIE · TRANSMISSION", ["Parcours guidé de 18 semaines", "Exercices et corrigés", "Apprendre depuis les bases"], "LEARN"),
-        (826, 485, YELLOW, "04 / EXPÉRIENCE OFFICINE", "TERRAIN · PROBLÈME RÉEL", ["Incidents de connexion observés", "Fiche de bonnes pratiques", "Projet tutoré en pharmacie"], "CARE"),
+        (826, 140, VIOLET, "02 / OBRAIL EUROPE", "COORDINATION · ML · DATA", ["Chef de groupe · équipe de cinq", "Pipeline ETL → ML → API → front", "208 commits sur main attribués"], "LEAD"),
+        (36, 485, CYAN, "03 / DASHAALIA", "DATA · CONTEXTE MÉDICAL", ["Projet d'équipe", "Dashboard Streamlit + Plotly", "Indicateurs d'interprétariat"], "DATA"),
+        (826, 485, YELLOW, "04 / FORMATION INFO", "PÉDAGOGIE · TRANSMISSION", ["Parcours guidé de 18 semaines", "Exercices et corrigés", "Apprendre depuis les bases"], "LEARN"),
     ]
     for x,y,color,title,subtitle,body,tag in cards:
         parts += [rect(x,y,338,228), rect(x,y,5,228,color,color,3),
@@ -179,28 +179,37 @@ def ecosystem() -> None:
                   line(x+22,y+89,x+316,y+89,LINE,1),
                   *[txt(x+22,y+122+j*28,b,15,WHITE) for j,b in enumerate(body)],
                   txt(x+314,y+208,tag,13,color,700,"end")]
-    parts += [line(0,730,1200,730),
-              txt(39,758,"LIENS = TRANSFERT DE COMPÉTENCES · LES PRODUITS NE SONT PAS CONNECTÉS ENTRE EUX",12,DIM)]
+    parts += ['<path class="dash" d="M600 507V741" fill="none" stroke="#5d7190" stroke-width="2"/>',
+              rect(380, 748, 440, 216), rect(380, 748, 5, 216, YELLOW, YELLOW, 3),
+              txt(402, 786, "05 / EXPÉRIENCE OFFICINE", 18, YELLOW, 700),
+              txt(402, 813, "TERRAIN · PROBLÈME RÉEL", 12, DIM, 700),
+              line(402, 830, 799, 830, LINE, 1),
+              txt(402, 858, "Incidents de connexion observés", 15),
+              txt(402, 888, "Fiche de bonnes pratiques", 15),
+              txt(402, 918, "Projet tutoré en pharmacie", 15),
+              line(0, 991, 1200, 991),
+              txt(39, 1019, "LIENS = TRANSFERT DE COMPÉTENCES · PRODUITS INDÉPENDANTS", 12, DIM)]
     close(parts,"ecosysteme-djams0.svg")
 
 
 def ecosystem_mobile() -> None:
-    parts = [header(600, 1200, "Projets de Djams0, version mobile", "Quatre expériences indépendantes : Lokasyon Péyi, Dashaalia, Formation informatique et projet tutoré en officine ; elles nourrissent un projet professionnel dans les logiciels de santé.")]
+    parts = [header(600, 1460, "Projets de Djams0, version mobile", "Cinq expériences indépendantes : Lokasyon Péyi, ObRail Europe avec rôle de chef de groupe, Dashaalia, Formation informatique et projet tutoré en officine ; elles nourrissent un projet professionnel dans les logiciels de santé.")]
     parts += [txt(25,43,"PROJETS / CONSTELLATION",23,WHITE,700),
-              txt(25,73,"QUATRE EXPÉRIENCES, UN CAP",16,DIM)]
+              txt(25,73,"CINQ EXPÉRIENCES, UN CAP",16,DIM)]
     cards = [
         (100,ORANGE,"01 / LOKASYON PÉYI",["Maquette C2C fonctionnelle","Parcours client / propriétaire","Mobilité · UX · produit"]),
-        (344,VIOLET,"02 / DASHAALIA",["Projet d'équipe","Dashboard Streamlit + Plotly","Data · contexte médical"]),
-        (588,CYAN,"03 / FORMATION INFO",["Parcours guidé de 18 semaines","Exercices et corrigés","Pédagogie · transmission"]),
-        (832,YELLOW,"04 / EXPÉRIENCE OFFICINE",["Incidents de connexion observés","Fiche de bonnes pratiques","Terrain · projet tutoré"]),
+        (344,VIOLET,"02 / OBRAIL EUROPE",["Chef de groupe · équipe de cinq","Pipeline ETL → ML → API → front","208 commits attribués sur main"]),
+        (588,CYAN,"03 / DASHAALIA",["Projet d'équipe","Dashboard Streamlit + Plotly","Data · contexte médical"]),
+        (832,YELLOW,"04 / FORMATION INFO",["Parcours guidé de 18 semaines","Exercices et corrigés","Pédagogie · transmission"]),
+        (1076,ORANGE,"05 / EXPÉRIENCE OFFICINE",["Incidents de connexion observés","Fiche de bonnes pratiques","Terrain · projet tutoré"]),
     ]
     for y,color,title,body in cards:
         parts += [rect(23,y,554,216),rect(23,y,5,216,color,color,3),
                   txt(43,y+38,title,20,color,700),
                   *[txt(43,y+86+j*32,b,17,WHITE if j<2 else DIM) for j,b in enumerate(body)]]
-    parts += [txt(300,1098,"CAP → LOGICIELS DE SANTÉ",21,CYAN,700,"middle"),
-              txt(300,1131,"Liens de compétences, projets séparés",16,DIM,400,"middle"),
-              txt(26,1174,"CARTE CONCEPTUELLE · PAS D'INTÉGRATION",12,DIM)]
+    parts += [txt(300,1342,"CAP → LOGICIELS DE SANTÉ",21,CYAN,700,"middle"),
+              txt(300,1375,"Liens de compétences, projets séparés",16,DIM,400,"middle"),
+              txt(26,1418,"CARTE CONCEPTUELLE · PAS D'INTÉGRATION",12,DIM)]
     close(parts,"ecosysteme-djams0-mobile.svg")
 
 
