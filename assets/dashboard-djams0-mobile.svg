@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="955" viewBox="0 0 600 955" role="img" aria-labelledby="title desc">
+<title id="title">Activité GitHub de Djams0, version mobile</title><desc id="desc">Au 11/12/2026 : 22 dépôts publics, 57 PR créées, 56 fusionnées. Graphique 2026 : 380 commits publics indexés en courbe et 54 PR en colonnes.</desc>
+<defs>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1c2a3d" stroke-width=".7"/></pattern>
+ <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#5a7899" opacity=".4"/></pattern>
+ <linearGradient id="rise" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#ffab77" stop-opacity=".08"/><stop offset="1" stop-color="#ffab77" stop-opacity=".5"/></linearGradient>
+</defs>
+<style>
+ text{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace}
+ .orbit{transform-origin:center;animation:pulse 5s ease-in-out infinite}
+ .dash{stroke-dasharray:6 9;animation:travel 5s linear infinite}
+ .spark{animation:spark 3.8s ease-in-out infinite}
+ @keyframes pulse{50%{opacity:.4;transform:scale(1.025)}}
+ @keyframes travel{to{stroke-dashoffset:-75}}
+ @keyframes spark{50%{opacity:.15}}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="600" height="955" rx="28" fill="#080c16"/><rect width="600" height="955" rx="28" fill="url(#grid)" opacity=".38"/>
+
+<text x="27" y="38" font-size="17" fill="#7ce4d4" font-weight="700" text-anchor="start" >DJAMS0 / CODE × CARE</text>
+<text x="27" y="83" font-size="28" fill="#eef3ff" font-weight="700" text-anchor="start" >DES SYSTÈMES UTILES.</text>
+<text x="27" y="110" font-size="16" fill="#93a9c5" font-weight="400" text-anchor="start" >DEV · DATA · UX · OFFICINE</text>
+<rect x="22" y="138" width="270" height="120" rx="16" fill="#111827" stroke="#263447" stroke-width="1.5"/>
+<text x="38" y="172" font-size="15" fill="#93a9c5" font-weight="700" text-anchor="start" >DÉPÔTS PUBLICS</text>
+<text x="38" y="232" font-size="51" fill="#7ce4d4" font-weight="700" text-anchor="start" >22</text>
+<rect x="306" y="138" width="270" height="120" rx="16" fill="#111827" stroke="#263447" stroke-width="1.5"/>
+<text x="322" y="172" font-size="15" fill="#93a9c5" font-weight="700" text-anchor="start" >PR PUBLIQUES</text>
+<text x="322" y="232" font-size="51" fill="#aeabff" font-weight="700" text-anchor="start" >57</text>
+<rect x="22" y="271" width="270" height="120" rx="16" fill="#111827" stroke="#263447" stroke-width="1.5"/>
+<text x="38" y="305" font-size="15" fill="#93a9c5" font-weight="700" text-anchor="start" >PR FUSIONNÉES</text>
+<text x="38" y="365" font-size="51" fill="#ffab77" font-weight="700" text-anchor="start" >56</text>
+<rect x="306" y="271" width="270" height="120" rx="16" fill="#111827" stroke="#263447" stroke-width="1.5"/>
+<text x="322" y="305" font-size="15" fill="#93a9c5" font-weight="700" text-anchor="start" >PROJETS PHARES</text>
+<text x="322" y="365" font-size="51" fill="#f4d18c" font-weight="700" text-anchor="start" >04</text>
+<rect x="22" y="415" width="556" height="352" rx="16" fill="#111827" stroke="#263447" stroke-width="1.5"/>
+<text x="40" y="453" font-size="19" fill="#eef3ff" font-weight="700" text-anchor="start" >ACTIVITÉ GITHUB · 2026</text>
+<text x="40" y="478" font-size="13" fill="#93a9c5" font-weight="400" text-anchor="start" >380 commits indexés · 54 PR publiques</text>
+<path d="M42 505L64 505" stroke="#7ce4d4" stroke-width="3" fill="none" />
+<text x="72" y="510" font-size="12" fill="#7ce4d4" font-weight="700" text-anchor="start" >COMMITS</text>
+<rect x="189" y="499" width="17" height="12" rx="3" fill="#ffab77" stroke="#ffab77" stroke-width="1.5"/>
+<text x="218" y="510" font-size="12" fill="#ffab77" font-weight="700" text-anchor="start" >PR</text>
+<path d="M78 690.0L538 690.0" stroke="#263447" stroke-width="1" fill="none" />
+<text x="68" y="694" font-size="11" fill="#93a9c5" font-weight="400" text-anchor="end" >0</text>
+<path d="M78 651.2L538 651.2" stroke="#263447" stroke-width="1" fill="none" />
+<text x="68" y="655" font-size="11" fill="#93a9c5" font-weight="400" text-anchor="end" >30</text>
+<path d="M78 612.5L538 612.5" stroke="#263447" stroke-width="1" fill="none" />
+<text x="68" y="616" font-size="11" fill="#93a9c5" font-weight="400" text-anchor="end" >60</text>
+<path d="M78 573.8L538 573.8" stroke="#263447" stroke-width="1" fill="none" />
+<text x="68" y="578" font-size="11" fill="#93a9c5" font-weight="400" text-anchor="end" >90</text>
+<path d="M78 535.0L538 535.0" stroke="#263447" stroke-width="1" fill="none" />
+<text x="68" y="539" font-size="11" fill="#93a9c5" font-weight="400" text-anchor="end" >120</text>
+<text x="78" y="715" font-size="12" fill="#93a9c5" font-weight="700" text-anchor="middle" >J</text>
+<text x="120" y="715" font-size="12" fill="#93a9c5" font-weight="700" text-anchor="middle" >F</text>
+<text x="162" y="715" font-size="12" fill="#93a9c5" font-weight="700" text-anchor="middle" >M</text>
+<text x="203" y="715" font-size="12" fill="#93a9c5" font-weight="700" text-anchor="middle" >A</text>
+<text x="245" y="715" font-size="12" fill="#93a9c5" font-weight="700" text-anchor="middle" >M</text>
+<text x="287" y="715" font-size="12" fill="#93a9c5" font-weight="700" text-anchor="middle" >J</text>
+<text x="329" y="715" font-size="12" fill="#93a9c5" font-weight="700" text-anchor="middle" >J</text>
+<text x="371" y="715" font-size="12" fill="#93a9c5" font-weight="700" text-anchor="middle" >A</text>
+<text x="413" y="715" font-size="12" fill="#93a9c5" font-weight="700" text-anchor="middle" >S</text>
+<text x="454" y="715" font-size="12" fill="#93a9c5" font-weight="700" text-anchor="middle" >O</text>
+<text x="496" y="715" font-size="12" fill="#93a9c5" font-weight="700" text-anchor="middle" >N</text>
+<text x="538" y="715" font-size="12" fill="#eef3ff" font-weight="700" text-anchor="middle" >D</text>
+<rect x="488.2" y="638.3" width="16" height="51.7" rx="4" fill="#ffab77" fill-opacity=".32" stroke="#ffab77" stroke-width="2"><title>N 2026 · PR : 40</title></rect>
+<rect x="530.0" y="671.9" width="16" height="18.1" rx="4" fill="#ffab77" fill-opacity=".32" stroke="#ffab77" stroke-width="2"><title>D 2026 · PR : 14</title></rect>
+<text x="551" y="665" font-size="12" fill="#ffab77" font-weight="700" text-anchor="start" >14</text>
+<path d="M78.0 638.3C91.9 638.3 105.9 655.1 119.8 655.1C133.8 655.1 147.7 650.0 161.6 650.0C175.6 650.0 189.5 673.2 203.5 673.2C217.4 673.2 231.3 597.0 245.3 597.0C259.2 597.0 273.2 624.1 287.1 624.1C301.0 624.1 315.0 690.0 328.9 690.0C342.8 690.0 356.8 688.7 370.7 688.7C384.7 688.7 398.6 682.2 412.5 682.2C426.5 682.2 440.4 690.0 454.4 690.0C468.3 690.0 482.2 555.7 496.2 555.7C510.1 555.7 524.1 644.8 538.0 644.8" fill="none" stroke="#7ce4d4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="78.0" cy="638.3" r="3.5" fill="#080c16" stroke="#7ce4d4" stroke-width="2"><title>J 2026 · Commits : 40</title></circle>
+<circle cx="119.8" cy="655.1" r="3.5" fill="#080c16" stroke="#7ce4d4" stroke-width="2"><title>F 2026 · Commits : 27</title></circle>
+<circle cx="161.6" cy="650.0" r="3.5" fill="#080c16" stroke="#7ce4d4" stroke-width="2"><title>M 2026 · Commits : 31</title></circle>
+<circle cx="203.5" cy="673.2" r="3.5" fill="#080c16" stroke="#7ce4d4" stroke-width="2"><title>A 2026 · Commits : 13</title></circle>
+<circle cx="245.3" cy="597.0" r="3.5" fill="#080c16" stroke="#7ce4d4" stroke-width="2"><title>M 2026 · Commits : 72</title></circle>
+<circle cx="287.1" cy="624.1" r="3.5" fill="#080c16" stroke="#7ce4d4" stroke-width="2"><title>J 2026 · Commits : 51</title></circle>
+<circle cx="328.9" cy="690.0" r="3.5" fill="#080c16" stroke="#7ce4d4" stroke-width="2"><title>J 2026 · Commits : 0</title></circle>
+<circle cx="370.7" cy="688.7" r="3.5" fill="#080c16" stroke="#7ce4d4" stroke-width="2"><title>A 2026 · Commits : 1</title></circle>
+<circle cx="412.5" cy="682.2" r="3.5" fill="#080c16" stroke="#7ce4d4" stroke-width="2"><title>S 2026 · Commits : 6</title></circle>
+<circle cx="454.4" cy="690.0" r="3.5" fill="#080c16" stroke="#7ce4d4" stroke-width="2"><title>O 2026 · Commits : 0</title></circle>
+<circle cx="496.2" cy="555.7" r="3.5" fill="#080c16" stroke="#7ce4d4" stroke-width="2"><title>N 2026 · Commits : 104</title></circle>
+<circle cx="538.0" cy="644.8" r="3.5" fill="#080c16" stroke="#7ce4d4" stroke-width="2"><title>D 2026 · Commits : 35</title></circle>
+<text x="530" y="632" font-size="12" fill="#7ce4d4" font-weight="700" text-anchor="end" >35</text>
+<text x="41" y="749" font-size="12" fill="#ffab77" font-weight="400" text-anchor="start" >MOIS PARTIEL AU 11.12.2026 UTC</text>
+<rect x="22" y="784" width="556" height="115" rx="16" fill="#111827" stroke="#263447" stroke-width="1.5"/>
+<text x="43" y="819" font-size="17" fill="#7ce4d4" font-weight="700" text-anchor="start" >CAP PROFESSIONNEL</text>
+<text x="43" y="851" font-size="17" fill="#eef3ff" font-weight="400" text-anchor="start" >Code + expérience en officine</text>
+<text x="43" y="877" font-size="16" fill="#aeabff" font-weight="400" text-anchor="start" >→ logiciels utiles à la santé</text>
+<text x="25" y="930" font-size="12" fill="#93a9c5" font-weight="400" text-anchor="start" >GITHUB PUBLIC · MÀJ 2026-12-11 UTC</text>
+</svg>

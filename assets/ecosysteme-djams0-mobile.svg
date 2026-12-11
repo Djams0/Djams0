@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1460" viewBox="0 0 600 1460" role="img" aria-labelledby="title desc">
+<title id="title">Projets de Djams0, version mobile</title><desc id="desc">Cinq expériences indépendantes : Lokasyon Péyi, ObRail Europe avec rôle de chef de groupe, Dashaalia, Formation informatique et projet tutoré en officine ; elles nourrissent un projet professionnel dans les logiciels de santé.</desc>
+<defs>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1c2a3d" stroke-width=".7"/></pattern>
+ <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#5a7899" opacity=".4"/></pattern>
+ <linearGradient id="rise" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#ffab77" stop-opacity=".08"/><stop offset="1" stop-color="#ffab77" stop-opacity=".5"/></linearGradient>
+</defs>
+<style>
+ text{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace}
+ .orbit{transform-origin:center;animation:pulse 5s ease-in-out infinite}
+ .dash{stroke-dasharray:6 9;animation:travel 5s linear infinite}
+ .spark{animation:spark 3.8s ease-in-out infinite}
+ @keyframes pulse{50%{opacity:.4;transform:scale(1.025)}}
+ @keyframes travel{to{stroke-dashoffset:-75}}
+ @keyframes spark{50%{opacity:.15}}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="600" height="1460" rx="28" fill="#080c16"/><rect width="600" height="1460" rx="28" fill="url(#grid)" opacity=".38"/>
+
+<text x="25" y="43" font-size="23" fill="#eef3ff" font-weight="700" text-anchor="start" >PROJETS / CONSTELLATION</text>
+<text x="25" y="73" font-size="16" fill="#93a9c5" font-weight="400" text-anchor="start" >CINQ EXPÉRIENCES, UN CAP</text>
+<rect x="23" y="100" width="554" height="216" rx="16" fill="#111827" stroke="#263447" stroke-width="1.5"/>
+<rect x="23" y="100" width="5" height="216" rx="3" fill="#ffab77" stroke="#ffab77" stroke-width="1.5"/>
+<text x="43" y="138" font-size="20" fill="#ffab77" font-weight="700" text-anchor="start" >01 / LOKASYON PÉYI</text>
+<text x="43" y="186" font-size="17" fill="#eef3ff" font-weight="400" text-anchor="start" >Maquette C2C fonctionnelle</text>
+<text x="43" y="218" font-size="17" fill="#eef3ff" font-weight="400" text-anchor="start" >Parcours client / propriétaire</text>
+<text x="43" y="250" font-size="17" fill="#93a9c5" font-weight="400" text-anchor="start" >Mobilité · UX · produit</text>
+<rect x="23" y="344" width="554" height="216" rx="16" fill="#111827" stroke="#263447" stroke-width="1.5"/>
+<rect x="23" y="344" width="5" height="216" rx="3" fill="#aeabff" stroke="#aeabff" stroke-width="1.5"/>
+<text x="43" y="382" font-size="20" fill="#aeabff" font-weight="700" text-anchor="start" >02 / OBRAIL EUROPE</text>
+<text x="43" y="430" font-size="17" fill="#eef3ff" font-weight="400" text-anchor="start" >Chef de groupe · équipe de cinq</text>
+<text x="43" y="462" font-size="17" fill="#eef3ff" font-weight="400" text-anchor="start" >Pipeline ETL → ML → API → front</text>
+<text x="43" y="494" font-size="17" fill="#93a9c5" font-weight="400" text-anchor="start" >208 commits attribués sur main</text>
+<rect x="23" y="588" width="554" height="216" rx="16" fill="#111827" stroke="#263447" stroke-width="1.5"/>
+<rect x="23" y="588" width="5" height="216" rx="3" fill="#7ce4d4" stroke="#7ce4d4" stroke-width="1.5"/>
+<text x="43" y="626" font-size="20" fill="#7ce4d4" font-weight="700" text-anchor="start" >03 / DASHAALIA</text>
+<text x="43" y="674" font-size="17" fill="#eef3ff" font-weight="400" text-anchor="start" >Projet d&#x27;équipe</text>
+<text x="43" y="706" font-size="17" fill="#eef3ff" font-weight="400" text-anchor="start" >Dashboard Streamlit + Plotly</text>
+<text x="43" y="738" font-size="17" fill="#93a9c5" font-weight="400" text-anchor="start" >Data · contexte médical</text>
+<rect x="23" y="832" width="554" height="216" rx="16" fill="#111827" stroke="#263447" stroke-width="1.5"/>
+<rect x="23" y="832" width="5" height="216" rx="3" fill="#f4d18c" stroke="#f4d18c" stroke-width="1.5"/>
+<text x="43" y="870" font-size="20" fill="#f4d18c" font-weight="700" text-anchor="start" >04 / FORMATION INFO</text>
+<text x="43" y="918" font-size="17" fill="#eef3ff" font-weight="400" text-anchor="start" >Parcours guidé de 18 semaines</text>
+<text x="43" y="950" font-size="17" fill="#eef3ff" font-weight="400" text-anchor="start" >Exercices et corrigés</text>
+<text x="43" y="982" font-size="17" fill="#93a9c5" font-weight="400" text-anchor="start" >Pédagogie · transmission</text>
+<rect x="23" y="1076" width="554" height="216" rx="16" fill="#111827" stroke="#263447" stroke-width="1.5"/>
+<rect x="23" y="1076" width="5" height="216" rx="3" fill="#ffab77" stroke="#ffab77" stroke-width="1.5"/>
+<text x="43" y="1114" font-size="20" fill="#ffab77" font-weight="700" text-anchor="start" >05 / EXPÉRIENCE OFFICINE</text>
+<text x="43" y="1162" font-size="17" fill="#eef3ff" font-weight="400" text-anchor="start" >Incidents de connexion observés</text>
+<text x="43" y="1194" font-size="17" fill="#eef3ff" font-weight="400" text-anchor="start" >Fiche de bonnes pratiques</text>
+<text x="43" y="1226" font-size="17" fill="#93a9c5" font-weight="400" text-anchor="start" >Terrain · projet tutoré</text>
+<text x="300" y="1342" font-size="21" fill="#7ce4d4" font-weight="700" text-anchor="middle" >CAP → LOGICIELS DE SANTÉ</text>
+<text x="300" y="1375" font-size="16" fill="#93a9c5" font-weight="400" text-anchor="middle" >Liens de compétences, projets séparés</text>
+<text x="26" y="1418" font-size="12" fill="#93a9c5" font-weight="400" text-anchor="start" >CARTE CONCEPTUELLE · PAS D&#x27;INTÉGRATION</text>
+</svg>
